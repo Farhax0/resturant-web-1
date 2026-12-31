@@ -1,0 +1,1749 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAVORA — Multi-Cuisine Luxury Dining</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'matte-black': '#101010',
+        'charcoal': '#1A1A1A',
+        'champagne-gold': '#C9A86A',
+        'warm-cream': '#F8F4EB',
+        'olive-green': '#344434',
+        'burgundy': '#722F37',
+        'primary': '#C9A86A',
+        'on-primary': '#101010',
+        'primary-hover': '#E5C281',
+        'secondary': '#722F37',
+        'on-secondary': '#F8F4EB',
+        'tertiary': '#344434',
+        'on-tertiary': '#F8F4EB',
+        'surface': '#101010',
+        'on-surface': '#F8F4EB',
+        'surface-container-low': '#1A1A1A',
+        'surface-container': '#22201E',
+        'surface-container-high': '#2C2926',
+        'on-surface-variant': '#D0C5B5',
+        'cream-surface': '#F8F4EB',
+        'on-cream-surface': '#101010',
+        'cream-muted': '#4D463A',
+        'outline': '#998F81',
+        'outline-variant': '#362F24',
+        'success': '#3B4B3A',
+        'on-success': '#F8F4EB',
+        'error': '#DE3730',
+        'on-error': '#070707',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'script': ['"Great Vibes"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '80px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'script-lg': ['40px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-hover': '600ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-hover': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes heroZoom {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.06); }
+    }
+    .hero-zoom {
+      animation: heroZoom 18s ease-out infinite alternate;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-zoom { animation: none; }
+    }
+    .nav-link-underline {
+      position: relative;
+    }
+    .nav-link-underline::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1px;
+      background-color: #C9A86A;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 250ms ease-out;
+    }
+    .nav-link-underline:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .hero-stagger-1 { animation: fadeSlideUp 700ms cubic-bezier(0.22, 1, 0.36, 1) 100ms both; }
+    .hero-stagger-2 { animation: fadeSlideUp 800ms cubic-bezier(0.22, 1, 0.36, 1) 220ms both; }
+    .hero-stagger-3 { animation: fadeSlideUp 800ms cubic-bezier(0.22, 1, 0.36, 1) 340ms both; }
+    .hero-stagger-4 { animation: fadeSlideUp 800ms cubic-bezier(0.22, 1, 0.36, 1) 460ms both; }
+    .reveal-up {
+      will-change: opacity, transform;
+    }
+    @keyframes badgePop {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+      100% { transform: scale(1); }
+    }
+    .badge-pop {
+      animation: badgePop 300ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    dialog[open] {
+      animation: fadeSlideUp 260ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-stagger-1, .hero-stagger-2, .hero-stagger-3, .hero-stagger-4, .badge-pop, dialog[open] {
+        animation: none !important;
+      }
+      .reveal-up {
+        will-change: auto;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <!-- 01. NAVIGATION BAR -->
+  <header id="main-navbar" class="fixed top-0 left-0 right-0 z-40 transition-colors duration-surface-enter bg-matte-black/60 border-b border-outline-variant/40">
+    <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+      <!-- Brand Logo -->
+      <a href="#hero" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="text-primary shrink-0">
+          <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1"></circle>
+          <path d="M12 22C12 18.5 15 17 18 17C21 17 24 15.5 24 12C24 9.5 21.5 8 18 8C14.5 8 12.5 9.8 12.5 12" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path>
+          <path d="M12 24C12.5 26.2 14.8 28 18 28C21.5 28 24 26.2 24 23.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path>
+          <circle cx="18" cy="17.5" r="1.5" fill="currentColor"></circle>
+        </svg>
+        <div class="flex flex-col">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm tracking-widest text-on-surface leading-none">SAVORA</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary tracking-widest">Fine Dining</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="#hero" class="nav-link-underline text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Home</span>
+        </a>
+        <a href="#signature-dishes" class="nav-link-underline text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Our Menu</span>
+        </a>
+        <a href="#about" class="nav-link-underline text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase">About Us</span>
+        </a>
+        <a href="#gallery" class="nav-link-underline text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Gallery</span>
+        </a>
+        <a href="#reservation" class="nav-link-underline text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Reservations</span>
+        </a>
+        <a href="#contact" class="nav-link-underline text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Contact</span>
+        </a>
+      </nav>
+
+      <!-- Right Utility Actions -->
+      <div class="flex items-center gap-gutter-sm lg:gap-gutter-md">
+        <button type="button" id="open-search-btn" aria-label="Search menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface-container-low text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md">search</span>
+        </button>
+
+        <button type="button" id="open-cart-btn" aria-label="Open shopping cart" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface-container-low text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md">shopping_bag</span>
+          <span id="cart-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-primary text-on-primary tabular-nums">
+            <span id="cart-count-text" data-design-text-token="label-sm" class="font-label text-label-sm">2</span>
+          </span>
+        </button>
+
+        <button type="button" id="open-account-btn" aria-label="Customer account" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant bg-surface-container-low text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md">person</span>
+        </button>
+
+        <a href="#reservation" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center bg-primary text-on-primary px-gutter-lg py-gutter-sm rounded-sm uppercase hover:bg-primary-hover transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Book a Table</span>
+        </a>
+
+        <!-- Mobile Hamburger -->
+        <button type="button" id="open-mobile-nav-btn" aria-label="Open menu navigation" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-outline-variant text-on-surface hover:border-primary hover:text-primary">
+          <span class="material-symbols-outlined text-title-lg">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 02. HERO SECTION -->
+    <section id="hero" class="relative min-h-[1024px] flex items-center pt-20 overflow-hidden bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <!-- Background Photography with Subtle Zoom -->
+      <div class="absolute inset-0 overflow-hidden">
+        <img id="hero-slide-img" src="images/image_1.png" alt="Plated gourmet dish on a dark candlelit restaurant table with warm ambient lighting" class="w-full h-full object-cover hero-zoom transition-opacity duration-surface-enter">
+        <div class="absolute inset-0 bg-gradient-to-r from-matte-black/95 via-matte-black/75 to-matte-black/65"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-matte-black via-transparent to-matte-black/50"></div>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg lg:px-page-margin w-full py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md hero-stagger-1">
+            <span class="w-10 h-px bg-primary"></span>
+            <p data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary">WELCOME TO SAVORA</p>
+          </div>
+
+          <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-on-surface text-balance hero-stagger-2" data-design-text-token="display-lg">
+            Where <span class="italic text-primary">Every Bite</span><br>Tells a Story.
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-xl text-pretty hero-stagger-3">
+            Experience extraordinary flavours, handcrafted dishes and unforgettable moments in an elegant atmosphere.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm hero-stagger-4">
+            <a href="#reservation" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-primary text-on-primary px-gutter-xl py-gutter-md rounded-sm uppercase hover:bg-primary-hover transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Reserve a Table</span>
+            </a>
+
+            <a href="#signature-dishes" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-transparent text-on-surface border border-primary px-gutter-xl py-gutter-md rounded-sm uppercase hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Our Menu</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Hero Metadata: Hours, Socials & Slide Controls -->
+        <div class="lg:col-span-4 flex flex-col lg:items-end justify-between gap-gutter-lg border-t lg:border-t-0 lg:border-l border-outline-variant/60 pt-gutter-lg lg:pt-0 lg:pl-gutter-xl">
+          <div class="flex flex-col lg:items-end gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Opening Hours</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface tabular-nums">Tue – Sun · 12:00 PM – 11:30 PM</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Jubilee Hills, Hyderabad</p>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <a href="#contact" aria-label="SAVORA Instagram" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">IG</span>
+            </a>
+            <a href="#contact" aria-label="SAVORA Facebook" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">FB</span>
+            </a>
+            <div class="h-4 w-px bg-outline-variant mx-1"></div>
+            <!-- Slide Navigation Dots -->
+            <div class="flex items-center gap-gutter-xs" role="group" aria-label="Hero showcase slides">
+              <button type="button" data-slide="0" aria-label="Slide 1" class="hero-dot w-6 h-1 bg-primary transition-colors duration-state-change"></button>
+              <button type="button" data-slide="1" aria-label="Slide 2" class="hero-dot w-3 h-1 bg-outline hover:bg-primary transition-colors duration-state-change"></button>
+              <button type="button" data-slide="2" aria-label="Slide 3" class="hero-dot w-3 h-1 bg-outline hover:bg-primary transition-colors duration-state-change"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#about" aria-label="Scroll to our story" class="hidden md:flex flex-col items-center gap-gutter-xs absolute bottom-6 left-1/2 -translate-x-1/2 z-10 text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest">Scroll</span>
+        <span class="material-symbols-outlined text-title-md animate-bounce">south</span>
+      </a>
+    </section>
+
+    <!-- 03. ABOUT THE RESTAURANT (Warm Cream Split-Screen) -->
+    <section id="about" class="bg-cream-surface text-on-cream-surface py-section-lg overflow-hidden">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+        <!-- Left Asymmetric Photography Composition -->
+        <div class="lg:col-span-6 relative pb-12 pr-6 lg:pr-12">
+          <div class="border border-primary/50 p-2">
+            <img src="images/image_2.png" alt="Luxury candlelit dining room at SAVORA" class="w-full h-96 lg:h-[460px] object-cover">
+          </div>
+          <!-- Overlapping Chef Portrait -->
+          <div class="w-48 sm:w-56 bg-cream-surface p-2 border border-primary absolute bottom-0 right-0 shadow-xl">
+            <img src="images/image_3.png" alt="Executive Chef Vikramaditya Rao plating a signature course" class="w-full h-56 sm:h-64 object-cover">
+          </div>
+        </div>
+
+        <!-- Right Editorial Story -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <span class="w-10 h-px bg-primary"></span>
+            <p data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-secondary">OUR STORY</p>
+          </div>
+
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-cream-surface text-balance">
+            Crafted With Passion,<br>Served With Love.
+          </h2>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-cream-muted text-pretty">
+            Born from a devotion to open-flame Indian heritage, artisanal Italian pasta craft, and refined Asian aromatics, SAVORA brings three culinary traditions together under one candlelit roof.
+          </p>
+
+          <p data-design-text-token="body-md" class="font-body text-body-md text-cream-muted text-pretty">
+            Every spice is roasted and stone-ground each morning, every stock simmers overnight, and every plate leaves our pass with quiet precision—honouring both memory and modern gastronomy.
+          </p>
+
+          <!-- Chef Signature -->
+          <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-outline/30">
+            <span data-design-text-token="script-lg" class="font-script text-script-lg-mobile lg:text-script-lg text-secondary">Vikramaditya Rao</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-cream-muted">Executive Chef &amp; Culinary Director</span>
+          </div>
+
+          <div class="pt-gutter-sm">
+            <a href="#chefs-special" class="inline-flex items-center gap-gutter-sm bg-on-cream-surface text-cream-surface px-gutter-xl py-gutter-md rounded-sm uppercase hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Discover Our Story</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. POPULAR DISHES (Signature Creations) -->
+    <section id="signature-dishes" class="bg-surface text-on-surface py-section-lg border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-lg reveal-up">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-10 h-px bg-primary"></span>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary">SIGNATURE CREATIONS</p>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
+              Our Signature Creations
+            </h2>
+          </div>
+
+          <button type="button" id="view-full-menu-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm border border-primary text-on-surface px-gutter-lg py-gutter-sm rounded-sm uppercase hover:bg-primary hover:text-on-primary transition-colors duration-state-change self-start md:self-auto">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Search Full Menu</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant_menu</span>
+          </button>
+        </div>
+
+        <!-- Interactive Menu Filter Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-section-sm pb-gutter-md border-b border-outline-variant reveal-up">
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter by cuisine">
+            <button type="button" data-filter="all" class="menu-filter-btn bg-primary text-on-primary px-gutter-md py-gutter-xs rounded-sm font-label text-label-md uppercase transition-colors duration-state-change">All Dishes</button>
+            <button type="button" data-filter="indian" class="menu-filter-btn bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary px-gutter-md py-gutter-xs rounded-sm font-label text-label-md uppercase transition-colors duration-state-change">Indian</button>
+            <button type="button" data-filter="italian" class="menu-filter-btn bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary px-gutter-md py-gutter-xs rounded-sm font-label text-label-md uppercase transition-colors duration-state-change">Italian</button>
+            <button type="button" data-filter="dessert" class="menu-filter-btn bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary px-gutter-md py-gutter-xs rounded-sm font-label text-label-md uppercase transition-colors duration-state-change">Desserts</button>
+          </div>
+          <div class="flex items-center gap-gutter-xs" role="group" aria-label="Filter by dietary preference">
+            <button type="button" data-diet="all" class="diet-filter-btn bg-surface-container-high text-on-surface border border-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase transition-colors duration-state-change">All</button>
+            <button type="button" data-diet="veg" class="diet-filter-btn bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase transition-colors duration-state-change">Veg</button>
+            <button type="button" data-diet="nonveg" class="diet-filter-btn bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase transition-colors duration-state-change">Non-Veg</button>
+          </div>
+        </div>
+
+        <!-- Dish Cards Grid -->
+        <div id="dishes-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Dish 1: Butter Chicken Royale -->
+          <article data-cuisine="indian" data-diet="nonveg" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="dish-card reveal-up bg-surface-container-low border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between group h-full">
+            <div>
+              <div class="relative overflow-hidden h-60">
+                <img src="images/image_4.png" alt="Butter Chicken Royale in a hammered brass and ceramic bowl" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover">
+                <!-- Non-Veg Indicator -->
+                <span title="Non-Vegetarian" class="absolute top-3 left-3 inline-flex items-center justify-center w-6 h-6 bg-surface/90 border border-secondary rounded-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+                </span>
+                <!-- Wishlist Button -->
+                <button type="button" aria-label="Save Butter Chicken Royale to wishlist" class="wishlist-btn absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Butter Chicken Royale</h3>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums shrink-0">₹549</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                  Char-grilled tandoori chicken simmered in heirloom tomato velvet makhani &amp; Kashmiri saffron.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-md border-t border-outline-variant">
+              <button type="button" data-dish="Butter Chicken Royale" data-price="549" data-img="../../images/dish_butter_chicken.jpg" data-desc="Char-grilled tandoori chicken simmered in heirloom tomato velvet makhani, finished with cultured white butter, kasoori methi, and Kashmiri saffron." class="quick-view-btn text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Quick View</span>
+              </button>
+              <button type="button" data-dish="Butter Chicken Royale" data-price="549" class="add-cart-btn inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-md py-gutter-sm rounded-sm hover:bg-primary-hover transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Add to Cart</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Dish 2: Truffle Mushroom Pasta -->
+          <article data-cuisine="italian" data-diet="veg" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="dish-card reveal-up bg-surface-container-low border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between group h-full">
+            <div>
+              <div class="relative overflow-hidden h-60">
+                <img src="images/image_5.png" alt="Truffle Mushroom Pasta on matte black plate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover">
+                <!-- Veg Indicator -->
+                <span title="Vegetarian" class="absolute top-3 left-3 inline-flex items-center justify-center w-6 h-6 bg-surface/90 border border-success rounded-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+                </span>
+                <button type="button" aria-label="Save Truffle Mushroom Pasta to wishlist" class="wishlist-btn absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Truffle Mushroom Pasta</h3>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums shrink-0">₹499</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                  Hand-rolled tagliatelle tossed with roasted porcini, aged Parmigiano-Reggiano &amp; black winter truffle.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-md border-t border-outline-variant">
+              <button type="button" data-dish="Truffle Mushroom Pasta" data-price="499" data-img="../../images/dish_truffle_pasta.jpg" data-desc="Hand-rolled bronze-die tagliatelle emulsified with wild porcini butter, 24-month aged Parmigiano-Reggiano, and freshly shaved black winter truffle." class="quick-view-btn text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Quick View</span>
+              </button>
+              <button type="button" data-dish="Truffle Mushroom Pasta" data-price="499" class="add-cart-btn inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-md py-gutter-sm rounded-sm hover:bg-primary-hover transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Add to Cart</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Dish 3: Paneer Tikka Signature -->
+          <article data-cuisine="indian" data-diet="veg" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="dish-card reveal-up bg-surface-container-low border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between group h-full">
+            <div>
+              <div class="relative overflow-hidden h-60">
+                <img src="images/image_6.png" alt="Paneer Tikka Signature on dark slate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover">
+                <span title="Vegetarian" class="absolute top-3 left-3 inline-flex items-center justify-center w-6 h-6 bg-surface/90 border border-success rounded-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+                </span>
+                <button type="button" aria-label="Save Paneer Tikka Signature to wishlist" class="wishlist-btn absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Paneer Tikka Signature</h3>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums shrink-0">₹399</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                  House-pressed malai cottage cheese marinated in hung curd, saffron &amp; smoked over charcoal.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-md border-t border-outline-variant">
+              <button type="button" data-dish="Paneer Tikka Signature" data-price="399" data-img="../../images/dish_paneer_tikka.jpg" data-desc="Artisanal house-churned paneer cubes marinated overnight in saffron hung curd and stone-ground royal cumin, finished over white charcoal." class="quick-view-btn text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Quick View</span>
+              </button>
+              <button type="button" data-dish="Paneer Tikka Signature" data-price="399" class="add-cart-btn inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-md py-gutter-sm rounded-sm hover:bg-primary-hover transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Add to Cart</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Dish 4: Wood-Fired Pizza -->
+          <article data-cuisine="italian" data-diet="veg" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="dish-card reveal-up bg-surface-container-low border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between group h-full">
+            <div>
+              <div class="relative overflow-hidden h-60">
+                <img src="images/image_7.png" alt="Artisanal Wood-Fired Neapolitan Pizza with fresh burrata" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover">
+                <span title="Vegetarian" class="absolute top-3 left-3 inline-flex items-center justify-center w-6 h-6 bg-surface/90 border border-success rounded-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+                </span>
+                <button type="button" aria-label="Save Wood-Fired Pizza to wishlist" class="wishlist-btn absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Wood-Fired Pizza</h3>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums shrink-0">₹449</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                  48-hour fermented sourdough crust, San Marzano DOP tomatoes, creamy burrata &amp; sweet basil.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-md border-t border-outline-variant">
+              <button type="button" data-dish="Wood-Fired Pizza" data-price="449" data-img="../../images/dish_wood_fired_pizza.jpg" data-desc="Blistered 48-hour fermented Neapolitan dough baked at 450°C with crushed San Marzano tomatoes, Pugliese burrata, and cold-pressed olive oil." class="quick-view-btn text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Quick View</span>
+              </button>
+              <button type="button" data-dish="Wood-Fired Pizza" data-price="449" class="add-cart-btn inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-md py-gutter-sm rounded-sm hover:bg-primary-hover transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Add to Cart</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Dish 5: Chicken Biryani -->
+          <article data-cuisine="indian" data-diet="nonveg" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="dish-card reveal-up bg-surface-container-low border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between group h-full">
+            <div>
+              <div class="relative overflow-hidden h-60">
+                <img src="images/image_8.png" alt="Royal Chicken Biryani in a sealed clay handi" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover">
+                <span title="Non-Vegetarian" class="absolute top-3 left-3 inline-flex items-center justify-center w-6 h-6 bg-surface/90 border border-secondary rounded-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+                </span>
+                <button type="button" aria-label="Save Chicken Biryani to wishlist" class="wishlist-btn absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Chicken Biryani</h3>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums shrink-0">₹499</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                  Aged basmati rice slow-dummed in a clay handi with saffron, crispy shallots &amp; roasted burani raita.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-md border-t border-outline-variant">
+              <button type="button" data-dish="Chicken Biryani" data-price="499" data-img="../../images/dish_chicken_biryani.jpg" data-desc="Slow-cooked Hyderabadi dum biryani sealed in pastry crust, layered with saffron-infused basmati, caramelized onions, and mint." class="quick-view-btn text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Quick View</span>
+              </button>
+              <button type="button" data-dish="Chicken Biryani" data-price="499" class="add-cart-btn inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-md py-gutter-sm rounded-sm hover:bg-primary-hover transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Add to Cart</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Dish 6: Chocolate Lava Cake -->
+          <article data-cuisine="dessert" data-diet="veg" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="dish-card reveal-up bg-surface-container-low border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between group h-full">
+            <div>
+              <div class="relative overflow-hidden h-60">
+                <img src="images/image_9.png" alt="Warm Chocolate Lava Cake with molten ganache and vanilla gelato" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover">
+                <span title="Vegetarian" class="absolute top-3 left-3 inline-flex items-center justify-center w-6 h-6 bg-surface/90 border border-success rounded-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+                </span>
+                <button type="button" aria-label="Save Chocolate Lava Cake to wishlist" class="wishlist-btn absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md">favorite</span>
+                </button>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <div class="flex items-start justify-between gap-gutter-sm">
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Chocolate Lava Cake</h3>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums shrink-0">₹299</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                  70% single-origin dark Valrhona fondant with molten ganache, gold leaf &amp; Madagascar vanilla gelato.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center justify-between gap-gutter-md border-t border-outline-variant">
+              <button type="button" data-dish="Chocolate Lava Cake" data-price="299" data-img="../../images/dish_chocolate_lava.jpg" data-desc="Warm 70% dark chocolate fondant baked to order, releasing rich molten ganache alongside house-churned Madagascar vanilla bean gelato." class="quick-view-btn text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Quick View</span>
+              </button>
+              <button type="button" data-dish="Chocolate Lava Cake" data-price="299" class="add-cart-btn inline-flex items-center gap-gutter-xs bg-primary text-on-primary px-gutter-md py-gutter-sm rounded-sm hover:bg-primary-hover transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Add to Cart</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+
+        <p id="dishes-empty" hidden data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-center py-section-sm border border-outline-variant rounded-sm mt-gutter-lg">
+          No dishes match this combination. Try selecting &#34;All&#34; dietary preference or another cuisine.
+        </p>
+      </div>
+    </section>
+
+    <!-- 06. CHEF'S SPECIAL SECTION -->
+    <section id="chefs-special" class="bg-surface-container-low text-on-surface py-section-lg border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-16 items-center">
+        <!-- Left Typography & Details -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg reveal-up">
+          <div>
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-secondary text-on-secondary uppercase">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Chef&#39;s Recommendation</span>
+            </span>
+          </div>
+
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+            A Masterpiece on Every Plate.
+          </h2>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+            <strong class="text-on-surface font-semibold">Smoked Saffron Lamb &amp; Risotto:</strong> 18-hour sous-vide herb-crusted rack finished over glowing rosemary embers, paired with aged Acquerello saffron risotto and black garlic jus.
+          </p>
+
+          <div class="border-y border-outline-variant py-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Key Ingredients</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              Himalayan lamb rack · Kashmiri Pampore saffron · Acquerello Carnaroli rice · Smoked rosemary · Fermented black garlic jus
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex items-baseline gap-gutter-sm">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">₹899</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Limited nightly service</span>
+            </div>
+
+            <button type="button" data-dish="Smoked Saffron Lamb &amp; Risotto" data-price="899" class="add-cart-btn inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-gutter-md rounded-sm uppercase hover:bg-primary-hover transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Order Now</span>
+            </button>
+          </div>
+
+          <div class="pt-gutter-xs">
+            <span data-design-text-token="script-lg" class="font-script text-script-lg-mobile lg:text-script-lg text-primary">Vikramaditya Rao</span>
+          </div>
+        </div>
+
+        <!-- Right Dramatic Dish Photography -->
+        <div class="lg:col-span-7">
+          <div class="relative border border-primary/40 p-2 bg-surface">
+            <img src="images/image_10.png" alt="Smoked Saffron Lamb and Risotto plated with rosemary smoke" class="w-full h-96 lg:h-[520px] object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. WHY CHOOSE US (Minimalist Editorial Pillars) -->
+    <section id="why-us" class="bg-surface text-on-surface py-section-lg border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+        <div class="max-w-2xl mb-section-sm flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-md">
+            <span class="w-10 h-px bg-primary"></span>
+            <p data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary">THE SAVORA STANDARD</p>
+          </div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
+            Crafted Without Compromise.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-gutter-xl gap-y-gutter-xl">
+          <div class="pt-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-primary">eco</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Fresh Ingredients</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Single-estate spices, organic farm produce, and daily morning market harvests.</p>
+          </div>
+
+          <div class="pt-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-primary">skillet</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Experienced Chefs</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Led by culinary veterans trained across India, Milan, and Tokyo.</p>
+          </div>
+
+          <div class="pt-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-primary">room_service</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Exceptional Service</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Attentive, unhurried hospitality tailored to every table and celebration.</p>
+          </div>
+
+          <div class="pt-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-primary">verified_user</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Hygienic Kitchen</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Spotless open culinary pass built to uncompromising food-safety standards.</p>
+          </div>
+
+          <div class="pt-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-primary">wine_bar</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Premium Dining</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Candlelit velvet salons, acoustic warmth, and an olive-tree courtyard terrace.</p>
+          </div>
+
+          <div class="pt-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-primary">local_shipping</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Fast Delivery</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Temperature-sealed gourmet packaging delivered hot within 35 minutes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08. TABLE RESERVATION -->
+    <section id="reservation" class="relative py-section-lg border-t border-outline-variant overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="images/image_2.png" alt="SAVORA evening dining room" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-matte-black/85"></div>
+      </div>
+
+      <div class="relative z-10 max-w-5xl mx-auto px-gutter-lg lg:px-page-margin">
+        <div class="bg-surface-container-low border border-outline-variant rounded-sm p-gutter-xl lg:p-12">
+          <div class="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col gap-gutter-sm">
+            <p data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary">BOOK A TABLE</p>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
+              Reserve Your Perfect Evening.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Select your preferred date, seating ambiance, and time slot for instant confirmation.
+            </p>
+          </div>
+
+          <form id="reservation-form" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg" novalidate>
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Full Name</span>
+              <input id="res-name" type="text" required placeholder="Ananya Sharma" class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Mobile Number</span>
+              <input id="res-phone" type="tel" required placeholder="+91 98765 43210" class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md tabular-nums focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Email Address</span>
+              <input id="res-email" type="email" required placeholder="ananya@example.in" class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+            </label>
+
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Guests</span>
+                <select id="res-guests" class="w-full bg-surface-container text-on-surface border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md tabular-nums focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                  <option value="2 Guests">2 Guests</option>
+                  <option value="4 Guests" selected>4 Guests</option>
+                  <option value="6 Guests">6 Guests</option>
+                  <option value="8+ Private">8+ Private</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Date</span>
+                <input id="res-date" type="date" value="2026-12-31" class="w-full bg-surface-container text-on-surface border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md tabular-nums focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+            </div>
+
+            <!-- Seating Preference & Occasion -->
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Seating Preference</span>
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <button type="button" data-seating="Indoor Dining" class="seating-btn bg-primary text-on-primary border border-primary py-gutter-sm px-gutter-md rounded-sm font-label text-label-md uppercase transition-colors duration-state-change">Indoor Dining</button>
+                <button type="button" data-seating="Outdoor Terrace" class="seating-btn bg-surface-container text-on-surface-variant border border-outline-variant hover:border-primary py-gutter-sm px-gutter-md rounded-sm font-label text-label-md uppercase transition-colors duration-state-change">Outdoor Terrace</button>
+              </div>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Special Occasion</span>
+              <select id="res-occasion" class="w-full bg-surface-container text-on-surface border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                <option value="None">Evening Dining</option>
+                <option value="Anniversary">Anniversary</option>
+                <option value="Birthday">Birthday Celebration</option>
+                <option value="Business">Private Business Dinner</option>
+              </select>
+            </label>
+
+            <!-- Time Slots -->
+            <div class="md:col-span-2 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Available Time Slots</span>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <button type="button" class="slot-btn px-gutter-md py-gutter-sm border border-outline-variant bg-surface-container text-on-surface rounded-sm font-label text-label-md tabular-nums hover:border-primary">6:30 PM</button>
+                <button type="button" class="slot-btn px-gutter-md py-gutter-sm border border-primary bg-primary text-on-primary rounded-sm font-label text-label-md tabular-nums">7:30 PM</button>
+                <button type="button" class="slot-btn px-gutter-md py-gutter-sm border border-outline-variant bg-surface-container text-on-surface rounded-sm font-label text-label-md tabular-nums hover:border-primary">8:15 PM</button>
+                <button type="button" disabled class="px-gutter-md py-gutter-sm border border-outline-variant bg-surface text-outline rounded-sm font-label text-label-md tabular-nums line-through cursor-not-allowed opacity-60">9:00 PM</button>
+                <button type="button" class="slot-btn px-gutter-md py-gutter-sm border border-outline-variant bg-surface-container text-on-surface rounded-sm font-label text-label-md tabular-nums hover:border-primary">9:45 PM</button>
+              </div>
+            </div>
+
+            <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant uppercase">Special Requests (Optional)</span>
+              <input id="res-notes" type="text" placeholder="Window table, nut allergy, or celebratory dessert note" class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+            </label>
+
+            <div class="md:col-span-2 flex flex-col items-center gap-gutter-sm pt-gutter-sm">
+              <p id="res-error" hidden role="alert" data-design-text-token="body-sm" class="font-body text-body-sm text-on-error bg-error px-gutter-md py-gutter-xs rounded-sm">Please enter your full name, mobile number, and email address.</p>
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full md:w-auto min-w-[280px] inline-flex items-center justify-center bg-primary text-on-primary px-gutter-xl py-gutter-md rounded-sm uppercase hover:bg-primary-hover transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Confirm Reservation</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09. RESTAURANT GALLERY (Masonry Editorial) -->
+    <section id="gallery" class="bg-surface text-on-surface py-section-lg border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-section-sm">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-10 h-px bg-primary"></span>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary">ATMOSPHERE &amp; CRAFT</p>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
+              Inside SAVORA
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-md">
+            From candlelit private salons to our olive-tree courtyard terrace and open culinary theatre.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md">
+          <button type="button" data-gallery-img="../../images/gallery_romantic_dining.jpg" data-gallery-title="Romantic Candlelit Salon" class="gallery-item md:col-span-4 relative overflow-hidden group border border-outline-variant">
+            <img src="images/image_11.png" alt="Candlelit romantic table for two" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover">
+          </button>
+          <button type="button" data-gallery-img="../../images/gallery_outdoor_terrace.jpg" data-gallery-title="Olive Tree Courtyard Terrace" class="gallery-item md:col-span-5 relative overflow-hidden group border border-outline-variant">
+            <img src="images/image_12.png" alt="Outdoor courtyard terrace at twilight" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover">
+          </button>
+          <button type="button" data-gallery-img="../../images/chef_portrait.jpg" data-gallery-title="Executive Chef at the Pass" class="gallery-item md:col-span-3 relative overflow-hidden group border border-outline-variant">
+            <img src="images/image_3.png" alt="Chef garnishing a dish" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover">
+          </button>
+          <button type="button" data-gallery-img="../../images/interior_dining.jpg" data-gallery-title="Main Velvet Dining Room" class="gallery-item md:col-span-6 relative overflow-hidden group border border-outline-variant">
+            <img src="images/image_2.png" alt="Main dining room interior" class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover">
+          </button>
+          <button type="button" data-gallery-img="../../images/dish_wood_fired_pizza.jpg" data-gallery-title="Artisanal Wood-Fired Oven" class="gallery-item md:col-span-3 relative overflow-hidden group border border-outline-variant">
+            <img src="images/image_7.png" alt="Wood-fired Neapolitan pizza" class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover">
+          </button>
+          <button type="button" data-gallery-img="../../images/dish_chocolate_lava.jpg" data-gallery-title="Patisserie &amp; Desserts" class="gallery-item md:col-span-3 relative overflow-hidden group border border-outline-variant">
+            <img src="images/image_9.png" alt="Chocolate lava cake dessert" class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CUSTOMER REVIEWS & 11. SPECIAL OFFERS -->
+    <section class="bg-surface-container-low text-on-surface py-section-lg border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Guest Reviews Carousel -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between">
+            <div>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary mb-1">GUEST STORIES</p>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Loved by Our Guests.</h2>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" id="prev-review-btn" aria-label="Previous review" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:border-primary hover:text-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md">west</span>
+              </button>
+              <button type="button" id="next-review-btn" aria-label="Next review" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:border-primary hover:text-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md">east</span>
+              </button>
+            </div>
+          </div>
+
+          <article id="review-card" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded-sm p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-1 text-primary" aria-label="5 out of 5 stars">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            </div>
+            <blockquote id="review-quote" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+              &#34;The Butter Chicken Royale and Truffle Mushroom Pasta at the same table felt effortless and extraordinary. Easily our favourite anniversary evening in the city.&#34;
+            </blockquote>
+            <div class="flex items-center gap-gutter-md pt-gutter-md border-t border-outline-variant">
+              <img id="review-avatar" src="images/image_13.png" alt="Meera Kapoor" class="w-12 h-12 rounded-full object-cover border border-primary">
+              <div>
+                <p id="review-name" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Meera Kapoor</p>
+                <p id="review-date" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">December 18, 2026</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Special Offers -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div>
+            <p data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary mb-1">CURATED EXPERIENCES</p>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">Seasonal &amp; Dining Offers</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <article class="bg-surface border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Weekend Specials</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface mt-1">Chef&#39;s 7-Course Tasting</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-2 text-balance">Curated Friday–Sunday evening tasting with complimentary welcome elixir.</p>
+              </div>
+              <a href="#reservation" class="inline-flex items-center gap-gutter-xs text-primary hover:text-primary-hover font-label text-label-md uppercase">
+                <span>Book Now</span>
+                <span class="material-symbols-outlined text-title-md">arrow_forward</span>
+              </a>
+            </article>
+
+            <article class="bg-surface border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Couple Dining</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface mt-1">Candlelit Terrace Table</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-2 text-balance">Private olive-courtyard table for two with bespoke floral setting &amp; dessert.</p>
+              </div>
+              <a href="#reservation" class="inline-flex items-center gap-gutter-xs text-primary hover:text-primary-hover font-label text-label-md uppercase">
+                <span>Book Now</span>
+                <span class="material-symbols-outlined text-title-md">arrow_forward</span>
+              </a>
+            </article>
+
+            <article class="bg-surface border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md sm:col-span-2">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+                <div>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Family Dining Combos</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface mt-1 text-balance">Sunday Royal Feast · Save 15%</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-1">Two starters, three signature mains, artisan breads &amp; two desserts for four.</p>
+                </div>
+                <a href="#signature-dishes" class="inline-flex items-center justify-center bg-primary text-on-primary px-gutter-lg py-gutter-sm rounded-sm font-label text-label-md uppercase shrink-0 hover:bg-primary-hover">Order Now</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. CONTACT & LOCATION -->
+    <section id="contact" class="bg-surface text-on-surface py-section-lg border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <span class="w-10 h-px bg-primary"></span>
+            <p data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary">VISIT US</p>
+          </div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
+            Find SAVORA
+          </h2>
+
+          <div class="flex flex-col gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-primary text-title-lg">location_on</span>
+              <div>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Plot 42, Road No. 36, Jubilee Hills</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Hyderabad, Telangana 500033 · Valet Parking Available</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-primary text-title-lg">schedule</span>
+              <div>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Tuesday – Sunday</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Lunch: 12:00 PM – 3:30 PM · Dinner: 6:30 PM – 11:30 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-gutter-sm pt-gutter-sm">
+            <a href="tel:+914023558800" class="inline-flex items-center gap-gutter-xs border border-primary text-on-surface px-gutter-md py-gutter-sm rounded-sm font-label text-label-md uppercase hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md">call</span>
+              <span>Call Concierge</span>
+            </a>
+            <a href="#reservation" class="inline-flex items-center gap-gutter-xs bg-tertiary text-on-tertiary px-gutter-md py-gutter-sm rounded-sm font-label text-label-md uppercase hover:opacity-90 transition-opacity duration-state-change">
+              <span class="material-symbols-outlined text-title-md">chat</span>
+              <span>WhatsApp</span>
+            </a>
+            <a href="#contact" class="inline-flex items-center gap-gutter-xs border border-outline-variant text-on-surface-variant px-gutter-md py-gutter-sm rounded-sm font-label text-label-md uppercase hover:border-primary hover:text-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md">directions</span>
+              <span>Get Directions</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Map & Quick Inquiry -->
+        <div class="lg:col-span-7 bg-surface-container-low border border-outline-variant rounded-sm p-gutter-xl grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <div class="bg-surface border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between min-h-[260px]">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Interactive Map</span>
+              <span class="material-symbols-outlined text-primary">my_location</span>
+            </div>
+            <div class="my-auto py-gutter-lg text-center flex flex-col items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-headline-lg text-primary">pin_drop</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">SAVORA Flagship</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Jubilee Hills · 17.4326° N, 78.4071° E</p>
+            </div>
+            <a href="#contact" class="w-full text-center border border-outline-variant py-gutter-xs rounded-sm font-label text-label-md uppercase text-on-surface hover:border-primary hover:text-primary">Open in Maps</a>
+          </div>
+
+          <form id="contact-form" class="flex flex-col gap-gutter-md">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Private Dining Inquiry</h3>
+            <input id="contact-name" type="text" placeholder="Your Name" required class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+            <input id="contact-email" type="email" placeholder="Email Address" required class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+            <textarea id="contact-message" rows="3" placeholder="Tell us about your event or inquiry" required class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"></textarea>
+            <p id="contact-status" hidden role="status" data-design-text-token="body-sm" class="font-body text-body-sm text-primary"></p>
+            <button type="submit" class="bg-primary text-on-primary py-gutter-sm px-gutter-lg rounded-sm font-label text-label-md uppercase hover:bg-primary-hover transition-colors duration-state-change">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 15. LUXURY DARK FOOTER -->
+  <footer class="bg-matte-black text-on-surface border-t border-outline-variant pt-section pb-24">
+    <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-section-sm border-b border-outline-variant">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-widest text-on-surface">SAVORA</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant max-w-sm">
+            A premier multi-cuisine fine-dining house celebrating Indian heritage, artisanal Italian pasta, and modern Asian craft.
+          </p>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <a href="#contact" class="px-gutter-sm py-gutter-xs border border-outline-variant rounded-sm font-label text-label-sm uppercase hover:border-primary hover:text-primary">Instagram</a>
+            <a href="#contact" class="px-gutter-sm py-gutter-xs border border-outline-variant rounded-sm font-label text-label-sm uppercase hover:border-primary hover:text-primary">Facebook</a>
+            <a href="#contact" class="px-gutter-sm py-gutter-xs border border-outline-variant rounded-sm font-label text-label-sm uppercase hover:border-primary hover:text-primary">YouTube</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Explore</h3>
+          <a href="#hero" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Home</a>
+          <a href="#signature-dishes" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Our Menu</a>
+          <a href="#about" class="font-body text-body-sm text-on-surface-variant hover:text-primary">About Us</a>
+          <a href="#reservation" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Reservations</a>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Cuisines</h3>
+          <a href="#signature-dishes" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Royal Indian</a>
+          <a href="#signature-dishes" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Artisanal Italian</a>
+          <a href="#signature-dishes" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Modern Asian</a>
+          <a href="#chefs-special" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Chef&#39;s Tasting</a>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">The Savora Journal</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Receive seasonal menu previews and private chef&#39;s table invitations.</p>
+          <form id="newsletter-form" class="flex gap-gutter-xs">
+            <input id="newsletter-email" type="email" required placeholder="Your email address" class="flex-1 bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+            <button type="submit" class="bg-primary text-on-primary px-gutter-md py-gutter-sm rounded-sm font-label text-label-md uppercase hover:bg-primary-hover transition-colors duration-state-change">Join</button>
+          </form>
+          <p id="newsletter-status" hidden role="status" data-design-text-token="body-sm" class="font-body text-body-sm text-primary"></p>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-outline">© 2026 SAVORA Fine Dining. All rights reserved.</p>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#contact" class="font-body text-body-sm text-outline hover:text-primary">Privacy Policy</a>
+          <a href="#contact" class="font-body text-body-sm text-outline hover:text-primary">Terms &amp; Conditions</a>
+          <a href="#contact" class="font-body text-body-sm text-outline hover:text-primary">Cancellation Policy</a>
+          <a href="#hero" aria-label="Back to top" class="inline-flex items-center gap-1 text-primary hover:text-primary-hover font-label text-label-sm uppercase">
+            <span>Top</span>
+            <span class="material-symbols-outlined text-title-md">north</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Concierge -->
+  <a href="#contact" aria-label="Chat with SAVORA on WhatsApp" class="fixed bottom-6 right-6 z-30 inline-flex items-center gap-gutter-xs bg-tertiary text-on-tertiary border border-primary/40 px-gutter-md py-gutter-sm rounded-full shadow-lg hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+    <span class="material-symbols-outlined text-title-md">chat</span>
+    <span data-design-text-token="label-md" class="font-label text-label-md uppercase hidden sm:inline">Concierge</span>
+  </a>
+
+  <!-- Toast Notification -->
+  <div id="savora-toast" hidden role="status" aria-live="polite" class="fixed bottom-6 left-6 z-50 bg-surface-container-high text-on-surface border border-primary px-gutter-lg py-gutter-sm rounded-sm shadow-xl flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check_circle</span>
+    <span id="savora-toast-text" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface"></span>
+  </div>
+
+  <!-- DIALOGS: Mobile Nav, Search, Account, Quick View, Cart Drawer, Reservation Confirmation, Gallery Lightbox -->
+  <dialog id="mobile-nav-dialog" class="bg-surface-container-low text-on-surface border-r border-outline-variant p-gutter-lg h-full max-w-xs w-full mr-auto ml-0 backdrop:bg-matte-black/80">
+    <div class="flex flex-col justify-between h-full">
+      <div>
+        <header class="flex items-center justify-between pb-gutter-md border-b border-outline-variant">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm tracking-widest text-on-surface">SAVORA</span>
+          <button type="button" id="mobile-nav-close" aria-label="Close navigation menu" class="text-on-surface-variant hover:text-primary">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </header>
+        <nav aria-label="Mobile" class="flex flex-col gap-gutter-md py-gutter-lg">
+          <a href="#hero" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary py-gutter-xs border-b border-outline-variant/40">Home</a>
+          <a href="#signature-dishes" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary py-gutter-xs border-b border-outline-variant/40">Our Menu</a>
+          <a href="#about" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary py-gutter-xs border-b border-outline-variant/40">About Us</a>
+          <a href="#gallery" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary py-gutter-xs border-b border-outline-variant/40">Gallery</a>
+          <a href="#reservation" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary py-gutter-xs border-b border-outline-variant/40">Reservations</a>
+          <a href="#contact" class="mobile-nav-link font-label text-label-lg uppercase text-on-surface hover:text-primary py-gutter-xs border-b border-outline-variant/40">Contact</a>
+        </nav>
+      </div>
+      <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-outline-variant">
+        <a href="#reservation" class="mobile-nav-link w-full text-center bg-primary text-on-primary py-gutter-sm rounded-sm font-label text-label-md uppercase hover:bg-primary-hover">Book a Table</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="search-dialog" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="bg-surface-container-low text-on-surface border border-outline-variant rounded-sm p-gutter-lg max-w-2xl w-full backdrop:bg-matte-black/80">
+    <header class="flex items-center justify-between pb-gutter-md border-b border-outline-variant gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-primary">search</span>
+        <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Search SAVORA Menu</h2>
+      </div>
+      <button type="button" id="search-close" aria-label="Close menu search" class="text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </header>
+    <div class="py-gutter-md flex flex-col gap-gutter-md">
+      <input id="search-input" type="search" placeholder="Search dishes, ingredients, or cuisines (e.g. truffle, biryani, pizza)..." class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-md focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+      <div id="search-results" class="flex flex-col gap-gutter-sm max-h-80 overflow-y-auto"></div>
+    </div>
+  </dialog>
+
+  <dialog id="account-dialog" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="bg-surface-container-low text-on-surface border border-outline-variant rounded-sm p-gutter-lg max-w-md w-full backdrop:bg-matte-black/80">
+    <header class="flex items-center justify-between pb-gutter-md border-b border-outline-variant">
+      <div>
+        <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Guest Profile</h2>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary mt-1">SAVORA Privé Member</p>
+      </div>
+      <button type="button" id="account-close" aria-label="Close guest profile" class="text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </header>
+    <div class="py-gutter-md flex flex-col gap-gutter-md">
+      <div class="p-gutter-md bg-surface-container border border-outline-variant rounded-sm flex flex-col gap-1">
+        <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Aarav Mehta</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">aarav.mehta@example.com · +91 98765 43210</p>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Upcoming Reservation</p>
+        <div class="p-gutter-sm bg-surface-container border border-outline-variant rounded-sm flex items-center justify-between">
+          <div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Table for 4 · Indoor Dining</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Fri, Jan 2 · 8:00 PM · #SAV-7310</p>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Confirmed</span>
+        </div>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Recent Order</p>
+        <div class="p-gutter-sm bg-surface-container border border-outline-variant rounded-sm flex items-center justify-between">
+          <div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Butter Chicken Royale, Garlic Naan</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Delivered · Dec 24</p>
+          </div>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums">₹698</span>
+        </div>
+      </div>
+    </div>
+    <footer class="pt-gutter-md border-t border-outline-variant flex justify-end">
+      <button type="button" id="account-done" class="px-gutter-lg py-gutter-sm bg-primary text-on-primary rounded-sm font-label text-label-md uppercase hover:bg-primary-hover">Close</button>
+    </footer>
+  </dialog>
+
+  <dialog id="quick-view-dialog" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="bg-surface-container-low text-on-surface border border-outline-variant rounded-sm p-0 max-w-xl w-full backdrop:bg-matte-black/80">
+    <div class="grid grid-cols-1 sm:grid-cols-2">
+      <img id="qv-img" src="images/image_4.png" alt="Dish preview" class="w-full h-64 sm:h-full object-cover">
+      <div class="p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <div>
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <h3 id="qv-title" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Dish Title</h3>
+            <button type="button" id="qv-close" aria-label="Close quick view" class="text-on-surface-variant hover:text-primary">
+              <span class="material-symbols-outlined">close</span>
+            </button>
+          </div>
+          <p id="qv-price" data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums mt-1">₹549</p>
+          <p id="qv-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-gutter-md"></p>
+        </div>
+        <button type="button" id="qv-add-btn" class="w-full bg-primary text-on-primary py-gutter-sm rounded-sm font-label text-label-md uppercase hover:bg-primary-hover">Add to Cart</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="cart-dialog" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" class="bg-surface-container-low text-on-surface border-l border-outline-variant p-gutter-lg h-full max-w-md w-full ml-auto mr-0 backdrop:bg-matte-black/80">
+    <div class="flex flex-col justify-between h-full">
+      <div class="overflow-y-auto pr-1">
+        <header class="flex items-center justify-between pb-gutter-md border-b border-outline-variant">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Your Order</h2>
+          <button type="button" id="cart-close" aria-label="Close cart" class="text-on-surface-variant hover:text-primary">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </header>
+        <div id="cart-items-list" class="py-gutter-md flex flex-col gap-gutter-md"></div>
+        <div id="cart-checkout-success" hidden class="p-gutter-md bg-surface-container border border-primary rounded-sm my-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-xs text-primary">
+            <span class="material-symbols-outlined text-title-md">check_circle</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md">Order Confirmed · #ORD-4821</span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Our kitchen has received your order. Estimated preparation &amp; delivery: 35 mins.</p>
+        </div>
+      </div>
+
+      <footer class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-sm">
+        <div class="flex gap-gutter-xs">
+          <input id="cart-coupon-input" type="text" placeholder="Coupon (try SAVORA10)" class="flex-1 bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-sm py-gutter-xs text-body-sm focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+          <button type="button" id="cart-coupon-apply" class="px-gutter-md py-gutter-xs border border-primary text-primary rounded-sm font-label text-label-sm uppercase hover:bg-primary hover:text-on-primary transition-colors duration-state-change">Apply</button>
+        </div>
+        <p id="cart-coupon-msg" hidden data-design-text-token="label-sm" class="font-label text-label-sm text-primary"></p>
+        <div class="flex items-center justify-between text-on-surface-variant">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">Subtotal</span>
+          <span id="cart-subtotal" data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">₹1,048</span>
+        </div>
+        <div class="flex items-center justify-between text-on-surface-variant">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm">GST (5%) &amp; Delivery</span>
+          <span id="cart-taxes" data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">₹52</span>
+        </div>
+        <div class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Total</span>
+          <span id="cart-total" data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums">₹1,100</span>
+        </div>
+        <button type="button" id="cart-checkout-btn" class="w-full text-center bg-primary text-on-primary py-gutter-md rounded-sm font-label text-label-md uppercase hover:bg-primary-hover transition-colors duration-state-change">Place Order</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <dialog id="reservation-dialog" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="bg-surface-container-low text-on-surface border border-outline-variant rounded-sm p-gutter-xl max-w-md w-full backdrop:bg-matte-black/80">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Reservation Confirmed</h2>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-primary mt-1">Reference #SAV-8492</p>
+      </div>
+      <button type="button" id="res-dialog-close" aria-label="Close confirmation" class="text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </header>
+    <p id="res-confirm-summary" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mb-gutter-lg"></p>
+    <footer class="flex items-center justify-end gap-gutter-md pt-gutter-md border-t border-outline-variant">
+      <button type="button" id="res-dialog-done" class="px-gutter-lg py-gutter-sm bg-primary text-on-primary rounded-sm font-label text-label-md uppercase hover:bg-primary-hover">Done</button>
+    </footer>
+  </dialog>
+
+  <dialog id="gallery-dialog" class="bg-surface text-on-surface border border-outline-variant rounded-sm p-gutter-md max-w-3xl w-full backdrop:bg-matte-black/90">
+    <div class="flex items-center justify-between pb-gutter-sm">
+      <p id="gallery-dialog-title" data-design-text-token="title-md" class="font-title text-title-md text-on-surface"></p>
+      <button type="button" id="gallery-dialog-close" aria-label="Close preview" class="text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <img id="gallery-dialog-img" src="images/image_2.png" alt="Gallery preview" class="w-full max-h-[768px] object-cover" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+  </dialog>
+
+  <script data-stitch-original-script="8bc16eabb7c85bc2===../../images/hero_gourmet_dish.jpg|||4533ef9ebbac3d8c===../../images/chefs_special_masterpiece.jpg|||e65b9f55fe8b2711===../../images/interior_dining.jpg|||8c1adb852503790b===../../images/dish_butter_chicken.jpg|||b8e507061993bdfb===../../images/dish_truffle_pasta.jpg|||cc07f4fdc7a99cd6===../../images/dish_paneer_tikka.jpg|||0cec03eb5f377987===../../images/dish_wood_fired_pizza.jpg|||c3d28e2250a5ae8a===../../images/dish_chicken_biryani.jpg|||271e55396c843478===../../images/dish_chocolate_lava.jpg|||4533ef9ebbac3d8c===../../images/chefs_special_masterpiece.jpg|||1cc303401a7c359a===../../images/avatar_guest_1.jpg|||b9edc3f27b6b1a04===../../images/avatar_guest_2.jpg|||70e8df37e132f8a3===../../images/avatar_guest_3.jpg">
+    // Toast Notification Helper
+    const toastEl = document.getElementById('savora-toast');
+    const toastTextEl = document.getElementById('savora-toast-text');
+    let toastTimer = null;
+    function showToast(message) {
+      toastTextEl.textContent = message;
+      toastEl.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { toastEl.hidden = true; }, 3200);
+    }
+
+    // Scroll Reveal Observer (Motion Graphics)
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealEls = document.querySelectorAll('.reveal-up');
+    if ('IntersectionObserver' in window && !prefersReducedMotion) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            if (typeof entry.target.animate === 'function') {
+              entry.target.animate(
+                [
+                  { opacity: 0.25, transform: 'translateY(22px)' },
+                  { opacity: 1, transform: 'translateY(0)' }
+                ],
+                { duration: 600, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' }
+              );
+            }
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+      revealEls.forEach((el) => revealObserver.observe(el));
+    }
+
+    // Navbar scroll transition
+    const navbar = document.getElementById('main-navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 40) {
+        navbar.classList.add('bg-surface', 'border-outline-variant');
+        navbar.classList.remove('bg-matte-black/60');
+      } else {
+        navbar.classList.remove('bg-surface');
+        navbar.classList.add('bg-matte-black/60');
+      }
+    });
+
+    // Hero Slide Controls with smooth crossfade
+    const heroSlides = [
+      'https://lh3.googleusercontent.com/aida/ALJJyrBrHEmdON6h9HYGh6je0dAms_kam77fuw3qp8LzHA8rFJ70NGv1502_mfVUvZTRxCRkMLL8sejhcuy2Tc439pflfKZ7OSVS3gfcja0_Hjou8JNKFbzTnta6e8WYZyAizr17gGagkVRt3wmoq5uEC_NXvd1PcwPR4zN8CQtmabFCAxUoCtHdlGal5CiT4TEHZG_yo1zQCqKbjiPe6TpnCwsRmCXYdg49EmwjUX6dB2j4AzBypUxjQcn4CCY',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBKB-GfYWXxytLRPRHTvCmzIc2_z_dOhAFIFMI5RMonGDm71Gaict5CZHBtyL5RDALSPg3uMJ1VmlcwoAFNMHP_FYd5eTZnYEq833Car1hFk-ZC23ENt3FM1LvUhel1vw64ClznqFDbuCHzYlUtu5kklqq8Nt5MQbee_ZdcWScammcXuSGpDtZl_u4ab8GVKhko8hjP0LivK6ep6Fe5BCaOj1nbg7ftw25q6DT5nnZcSJG2Hd0YGZFiivIN2Mz3wMAm2g',
+      'https://lh3.googleusercontent.com/aida/ALJJyrBK0EhO_Nw6D3NkdJoal4g9YbyjA2nUyRBfV1tnveGo45ZYHTW0jFwFHkKu9jPHsc32CFhZrSyc_eKoYIqGfs077VTORa85wBwmBgO5VqSCEZ_SfbLPV80ds_DL1IasTOgkJWKFuaqFdP97haWogrKDYqwc84_tYRdD4poh_gbfRN2X1_dWdWCPR0YPnvLHzBGxGUNc_QaYiiY7VEicsLTRxcRT2-n3_eMduZg1PO1XmAM_y58Z4LAYTQ'
+    ];
+    const heroImg = document.getElementById('hero-slide-img');
+    document.querySelectorAll('.hero-dot').forEach((dot) => {
+      dot.addEventListener('click', () => {
+        const idx = Number(dot.dataset.slide);
+        heroImg.style.opacity = '0.35';
+        setTimeout(() => {
+          heroImg.src = heroSlides[idx];
+          heroImg.style.opacity = '1';
+        }, 180);
+        document.querySelectorAll('.hero-dot').forEach((d, i) => {
+          d.classList.toggle('w-6', i === idx);
+          d.classList.toggle('bg-primary', i === idx);
+          d.classList.toggle('w-3', i !== idx);
+          d.classList.toggle('bg-outline', i !== idx);
+        });
+      });
+    });
+
+    // Mobile Navigation Drawer
+    const mobileNavDialog = document.getElementById('mobile-nav-dialog');
+    document.getElementById('open-mobile-nav-btn').addEventListener('click', () => mobileNavDialog.showModal());
+    document.getElementById('mobile-nav-close').addEventListener('click', () => mobileNavDialog.close());
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => mobileNavDialog.close());
+    });
+
+    // Account Dialog
+    const accountDialog = document.getElementById('account-dialog');
+    document.getElementById('open-account-btn').addEventListener('click', () => accountDialog.showModal());
+    document.getElementById('account-close').addEventListener('click', () => accountDialog.close());
+    document.getElementById('account-done').addEventListener('click', () => accountDialog.close());
+
+    // Menu Cuisine & Dietary Filters
+    let activeCuisine = 'all';
+    let activeDiet = 'all';
+    const dishCards = document.querySelectorAll('.dish-card');
+    const dishesEmpty = document.getElementById('dishes-empty');
+
+    function applyMenuFilters() {
+      let visibleCount = 0;
+      dishCards.forEach((card) => {
+        const matchCuisine = activeCuisine === 'all' || card.dataset.cuisine === activeCuisine;
+        const matchDiet = activeDiet === 'all' || card.dataset.diet === activeDiet;
+        const show = matchCuisine && matchDiet;
+        card.hidden = !show;
+        if (show) {
+          card.classList.add('is-visible');
+          visibleCount += 1;
+        }
+      });
+      dishesEmpty.hidden = visibleCount > 0;
+    }
+
+    document.querySelectorAll('.menu-filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCuisine = btn.dataset.filter;
+        document.querySelectorAll('.menu-filter-btn').forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('bg-primary', active);
+          b.classList.toggle('text-on-primary', active);
+          b.classList.toggle('bg-surface-container-low', !active);
+          b.classList.toggle('text-on-surface-variant', !active);
+          b.classList.toggle('border', !active);
+          b.classList.toggle('border-outline-variant', !active);
+        });
+        applyMenuFilters();
+      });
+    });
+
+    document.querySelectorAll('.diet-filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeDiet = btn.dataset.diet;
+        document.querySelectorAll('.diet-filter-btn').forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('bg-surface-container-high', active);
+          b.classList.toggle('text-on-surface', active);
+          b.classList.toggle('border-primary', active);
+          b.classList.toggle('bg-surface-container-low', !active);
+          b.classList.toggle('text-on-surface-variant', !active);
+          b.classList.toggle('border-outline-variant', !active);
+        });
+        applyMenuFilters();
+      });
+    });
+
+    // Cart State & Controls
+    const cart = [
+      { name: 'Butter Chicken Royale', price: 549, qty: 1 },
+      { name: 'Truffle Mushroom Pasta', price: 499, qty: 1 }
+    ];
+    let couponDiscountRate = 0;
+    const cartBadge = document.getElementById('cart-count-badge');
+    const cartBadgeText = document.getElementById('cart-count-text');
+    const cartItemsList = document.getElementById('cart-items-list');
+    const cartSubtotalEl = document.getElementById('cart-subtotal');
+    const cartTaxesEl = document.getElementById('cart-taxes');
+    const cartTotalEl = document.getElementById('cart-total');
+    const cartDialog = document.getElementById('cart-dialog');
+    const cartSuccessEl = document.getElementById('cart-checkout-success');
+
+    function popCartBadge() {
+      cartBadge.classList.remove('badge-pop');
+      void cartBadge.offsetWidth;
+      cartBadge.classList.add('badge-pop');
+    }
+
+    function renderCart() {
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const discount = Math.round(subtotal * couponDiscountRate);
+      const discountedSubtotal = subtotal - discount;
+      const gst = Math.round(discountedSubtotal * 0.05);
+      const delivery = subtotal > 0 && discountedSubtotal < 999 ? 49 : 0;
+      const grandTotal = discountedSubtotal + gst + delivery;
+
+      cartBadgeText.textContent = String(totalItems);
+      cartSubtotalEl.textContent = '₹' + subtotal.toLocaleString('en-IN');
+      cartTaxesEl.textContent = delivery > 0
+        ? `₹${gst} GST + ₹${delivery} Delivery`
+        : `₹${gst} GST (Free Delivery)`;
+      cartTotalEl.textContent = '₹' + grandTotal.toLocaleString('en-IN');
+
+      if (cart.length === 0) {
+        cartItemsList.innerHTML = '<p class="font-body text-body-sm text-on-surface-variant py-gutter-lg text-center">Your cart is empty. Add a signature dish to begin.</p>';
+        return;
+      }
+
+      cartItemsList.innerHTML = cart.map((item, idx) => `
+        <div class="flex items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-sm">
+          <div class="min-w-0">
+            <p class="font-title text-title-md text-on-surface truncate">${item.name}</p>
+            <p class="font-body text-body-sm text-on-surface-variant tabular-nums">₹${item.price} each</p>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <button type="button" data-idx="${idx}" aria-label="Decrease quantity of ${item.name}" class="cart-dec w-7 h-7 rounded-sm border border-outline-variant text-on-surface hover:border-primary hover:text-primary flex items-center justify-center">−</button>
+            <span class="font-title text-title-md text-on-surface tabular-nums w-5 text-center">${item.qty}</span>
+            <button type="button" data-idx="${idx}" aria-label="Increase quantity of ${item.name}" class="cart-inc w-7 h-7 rounded-sm border border-outline-variant text-on-surface hover:border-primary hover:text-primary flex items-center justify-center">+</button>
+            <button type="button" data-idx="${idx}" aria-label="Remove ${item.name}" class="cart-rem ml-1 text-on-surface-variant hover:text-secondary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md">delete</span>
+            </button>
+          </div>
+        </div>
+      `).join('');
+
+      cartItemsList.querySelectorAll('.cart-inc').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          cart[Number(btn.dataset.idx)].qty += 1;
+          renderCart();
+          popCartBadge();
+        });
+      });
+      cartItemsList.querySelectorAll('.cart-dec').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const i = Number(btn.dataset.idx);
+          if (cart[i].qty > 1) cart[i].qty -= 1;
+          else cart.splice(i, 1);
+          renderCart();
+          popCartBadge();
+        });
+      });
+      cartItemsList.querySelectorAll('.cart-rem').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          cart.splice(Number(btn.dataset.idx), 1);
+          renderCart();
+          popCartBadge();
+        });
+      });
+    }
+    renderCart();
+
+    function addToCart(name, price) {
+      cartSuccessEl.hidden = true;
+      const existing = cart.find((i) => i.name === name);
+      if (existing) existing.qty += 1;
+      else cart.push({ name, price, qty: 1 });
+      renderCart();
+      popCartBadge();
+      showToast(`Added ${name} to your order`);
+    }
+
+    document.getElementById('open-cart-btn').addEventListener('click', () => cartDialog.showModal());
+    document.getElementById('cart-close').addEventListener('click', () => cartDialog.close());
+
+    document.getElementById('cart-coupon-apply').addEventListener('click', () => {
+      const code = document.getElementById('cart-coupon-input').value.trim().toUpperCase();
+      const msgEl = document.getElementById('cart-coupon-msg');
+      msgEl.hidden = false;
+      if (code === 'SAVORA10') {
+        couponDiscountRate = 0.1;
+        msgEl.textContent = '10% SAVORA Privé discount applied.';
+      } else {
+        couponDiscountRate = 0;
+        msgEl.textContent = 'Try code SAVORA10 for 10% off your order.';
+      }
+      renderCart();
+    });
+
+    document.getElementById('cart-checkout-btn').addEventListener('click', () => {
+      if (cart.length === 0) {
+        showToast('Add a dish before placing an order');
+        return;
+      }
+      cart.length = 0;
+      couponDiscountRate = 0;
+      renderCart();
+      cartSuccessEl.hidden = false;
+      showToast('Order #ORD-4821 confirmed');
+    });
+
+    document.querySelectorAll('.add-cart-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        addToCart(btn.dataset.dish, Number(btn.dataset.price));
+      });
+    });
+
+    // Search Menu Dialog
+    const menuCatalog = [
+      { name: 'Butter Chicken Royale', cuisine: 'Indian · Non-Veg', price: 549, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDnYsuJiSqr6tpi4cOPdkmWVitNICoRR9EPOwy0ICYCpbGWpW0JsLv-EwOz42dZ3mfeyCqt2PD-uGJqMO_UQxVQGf4qbZbvapoLwXD5UkakaK7J3-qBLlmCmYlpIU19gLOOFwZuw-_Bee414jBlIB2O6ZTrjybD0gUXNhgnGrS6rPyTkbQQZ_Asbg-vftYpDEJXZYmXb2wfd4ZYunGEQz-nxOgUroHtBvzBxwRxFeiBnvoKwgZfsTAwsPn1B_U' },
+      { name: 'Truffle Mushroom Pasta', cuisine: 'Italian · Veg', price: 499, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDIYA2KS57Ko_PDRzVsrhnb3esfs9kH0Fmo3Ro5x7Or4mwY5ozGO89HL9LuQheJvSIeSLZsSLO63AtrX5jSrn-jPybG6y8N4tKQkaCXeW8LFle2k1GgXJW-mT7lSKi83AMqsASANvlg34XufDHGLMTRuU3p29QBqWeb_8HxY0yVae1_YXSwSHC_gkaUYs-_DsJlcM9hSLXO1kw_Omx09fksA8LYJ72O3_ZC3fx04aUm-G3W7RQJxtAKmL2PrQ' },
+      { name: 'Paneer Tikka Signature', cuisine: 'Indian · Veg', price: 399, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDBJ1d0rQIfcHI5u9AgQo8d1GfdcBCpdD3k_K_XGMRuOapgP2TX8W9RmHsNlg9dbPvYmGv_VFDOzX-dQ2PA_CoGYGRN0Bx2_TwpDTZECb11IC2JaF64MdbDzsAIqCuyhY0CZStzEpCwTDuYDldZXgyv4drRWBG_OmejXHSSow89XOVJTpKjmy9n8_spIIwykoCoz5NL_E7UOk3U7W0NWRfrEc1hgQi53sn5FAEXaCj1Qsjcgen2xTtUMqor' },
+      { name: 'Wood-Fired Pizza', cuisine: 'Italian · Veg', price: 449, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAd4XyVbPQh2E2g5uVGFn_v74YL0ism6Vpz4KyamXLexxzsEdeu4oY2BDNWagM1nDCMsRsQThsmNHjQYYKuvo9j4zFaH0X88XUjbuiHJtRBoW9PI4h7PTuXcbwIWHkZZbw4t2aD_cHVCbg9FuWAaRo-iDKaZFaPDyMk-Owunb_r719sTFgdzmxqjGWKU53NTuNLyO8LcVbY-WRgR2qP3By4J9lccEMh_Az4eZavb50-xgBCfWtKpuz2JanqwyTA' },
+      { name: 'Chicken Biryani', cuisine: 'Indian · Non-Veg', price: 499, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAagNCJFT3-s4ab_SPXvA_8E77JtxD-2UiAjXuvc72-4X3rKVmhvi-pzVlAY_fNnvJJqwF6BOTlgXKvMc4lkdRkXc9bCdO3ORV2wZfnoomFyG1UvFetL5wCB-yo9OIcwyx7LQCRfbhr2_CGBAEqVAbba-XRmuzrYCqFhxR3LjR3YtmMPpWLygb8o63JdPBYYTp0O9Wi9527lydXamyC48WHEEGCrFPI4Bx6I4OtB015cAp3YtCYgWxUO5YreT44' },
+      { name: 'Chocolate Lava Cake', cuisine: 'Dessert · Veg', price: 299, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDMUB3VON-F3CILOYEXmtFJZVgwmMnO_KnngfBjBbyGPHGal7euyORBlxf03G2xYBvT3y2XoOdA-z9exBNdHlMyinGIeyPTFj0fuBmsPoDDqy-qR31ZKBokZ89rJitUy4yB5Pm8o25o1o-eXnWeT9jdc_43j3Df-3LZ4aXzMxCFcezFarH6L_-NGGIiEp7vQ1jintkG7_oteSjhcPj8TBPsAO5csYj9vSpm7lSrmxt-edmMNhb-Y1a13dgt9io' },
+      { name: "Smoked Saffron Lamb & Risotto (Chef's Special)", cuisine: "Chef's Special · Non-Veg", price: 1450, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBKB-GfYWXxytLRPRHTvCmzIc2_z_dOhAFIFMI5RMonGDm71Gaict5CZHBtyL5RDALSPg3uMJ1VmlcwoAFNMHP_FYd5eTZnYEq833Car1hFk-ZC23ENt3FM1LvUhel1vw64ClznqFDbuCHzYlUtu5kklqq8Nt5MQbee_ZdcWScammcXuSGpDtZl_u4ab8GVKhko8hjP0LivK6ep6Fe5BCaOj1nbg7ftw25q6DT5nnZcSJG2Hd0YGZFiivIN2Mz3wMAm2g' }
+    ];
+    const searchDialog = document.getElementById('search-dialog');
+    const searchInput = document.getElementById('search-input');
+    const searchResultsEl = document.getElementById('search-results');
+
+    function renderSearchResults(query) {
+      const q = query.trim().toLowerCase();
+      const matches = menuCatalog.filter((d) =>
+        d.name.toLowerCase().includes(q) || d.cuisine.toLowerCase().includes(q)
+      );
+      if (matches.length === 0) {
+        searchResultsEl.innerHTML = '<p class="font-body text-body-sm text-on-surface-variant py-gutter-md text-center">No dishes found matching your search.</p>';
+        return;
+      }
+      searchResultsEl.innerHTML = matches.map((d) => `
+        <div class="flex items-center justify-between gap-gutter-md p-gutter-sm bg-surface-container border border-outline-variant rounded-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <img src="${d.img}" alt="${d.name}" class="w-12 h-12 rounded-sm object-cover shrink-0">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-on-surface truncate">${d.name}</p>
+              <p class="font-body text-body-sm text-on-surface-variant">${d.cuisine} · <span class="text-primary tabular-nums">₹${d.price}</span></p>
+            </div>
+          </div>
+          <button type="button" data-dish="${d.name}" data-price="${d.price}" class="search-add-btn shrink-0 bg-primary text-on-primary px-gutter-md py-gutter-xs rounded-sm font-label text-label-sm uppercase hover:bg-primary-hover">Add</button>
+        </div>
+      `).join('');
+
+      searchResultsEl.querySelectorAll('.search-add-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          addToCart(btn.dataset.dish, Number(btn.dataset.price));
+        });
+      });
+    }
+
+    function openSearchModal() {
+      renderSearchResults(searchInput.value);
+      searchDialog.showModal();
+      searchInput.focus();
+    }
+    document.getElementById('open-search-btn').addEventListener('click', openSearchModal);
+    document.getElementById('view-full-menu-btn').addEventListener('click', openSearchModal);
+    document.getElementById('search-close').addEventListener('click', () => searchDialog.close());
+    searchInput.addEventListener('input', () => renderSearchResults(searchInput.value));
+
+    // Wishlist Toggle
+    document.querySelectorAll('.wishlist-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const active = btn.classList.toggle('text-primary');
+        icon.style.fontVariationSettings = active ? "'FILL' 1" : "'FILL' 0";
+        showToast(active ? 'Saved to your favourites' : 'Removed from favourites');
+      });
+    });
+
+    // Quick View Dialog
+    const qvDialog = document.getElementById('quick-view-dialog');
+    let qvCurrent = null;
+    document.querySelectorAll('.quick-view-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        qvCurrent = { name: btn.dataset.dish, price: Number(btn.dataset.price) };
+        document.getElementById('qv-title').textContent = btn.dataset.dish;
+        document.getElementById('qv-price').textContent = '₹' + btn.dataset.price;
+        document.getElementById('qv-img').src = btn.dataset.img;
+        document.getElementById('qv-desc').textContent = btn.dataset.desc;
+        qvDialog.showModal();
+      });
+    });
+    document.getElementById('qv-close').addEventListener('click', () => qvDialog.close());
+    document.getElementById('qv-add-btn').addEventListener('click', () => {
+      if (qvCurrent) {
+        addToCart(qvCurrent.name, qvCurrent.price);
+        qvDialog.close();
+        cartDialog.showModal();
+      }
+    });
+
+    // Reservation Form
+    let selectedSeating = 'Indoor Dining';
+    let selectedSlot = '7:30 PM';
+    document.querySelectorAll('.seating-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        selectedSeating = btn.dataset.seating;
+        document.querySelectorAll('.seating-btn').forEach((b) => {
+          const isSelected = b === btn;
+          b.classList.toggle('bg-primary', isSelected);
+          b.classList.toggle('text-on-primary', isSelected);
+          b.classList.toggle('border-primary', isSelected);
+          b.classList.toggle('bg-surface-container', !isSelected);
+          b.classList.toggle('text-on-surface-variant', !isSelected);
+        });
+      });
+    });
+    document.querySelectorAll('.slot-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        selectedSlot = btn.textContent.trim();
+        document.querySelectorAll('.slot-btn').forEach((b) => {
+          const isSelected = b === btn;
+          b.classList.toggle('bg-primary', isSelected);
+          b.classList.toggle('text-on-primary', isSelected);
+          b.classList.toggle('border-primary', isSelected);
+          b.classList.toggle('bg-surface-container', !isSelected);
+          b.classList.toggle('text-on-surface', !isSelected);
+        });
+      });
+    });
+
+    const resDialog = document.getElementById('reservation-dialog');
+    const resError = document.getElementById('res-error');
+    document.getElementById('reservation-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('res-name').value.trim();
+      const phone = document.getElementById('res-phone').value.trim();
+      const email = document.getElementById('res-email').value.trim();
+      if (!name || !phone || !email) {
+        resError.hidden = false;
+        return;
+      }
+      resError.hidden = true;
+      const guests = document.getElementById('res-guests').value;
+      const date = document.getElementById('res-date').value;
+      document.getElementById('res-confirm-summary').textContent =
+        `Thank you, ${name}. Your table for ${guests} on ${date} at ${selectedSlot} (${selectedSeating}) is confirmed.`;
+      resDialog.showModal();
+    });
+    document.getElementById('res-dialog-close').addEventListener('click', () => resDialog.close());
+    document.getElementById('res-dialog-done').addEventListener('click', () => resDialog.close());
+
+    // Private Dining Contact Form & Newsletter Form
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const status = document.getElementById('contact-status');
+      status.textContent = `Thank you, ${name || 'Guest'}. Our private dining concierge will reply within 2 hours.`;
+      status.hidden = false;
+      e.target.reset();
+      showToast('Inquiry sent to SAVORA Concierge');
+    });
+
+    document.getElementById('newsletter-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const status = document.getElementById('newsletter-status');
+      status.textContent = 'Welcome to The Savora Journal. Seasonal previews await.';
+      status.hidden = false;
+      e.target.reset();
+      showToast('Subscribed to The Savora Journal');
+    });
+
+    // Gallery Lightbox
+    const galleryDialog = document.getElementById('gallery-dialog');
+    document.querySelectorAll('.gallery-item').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.getElementById('gallery-dialog-img').src = btn.dataset.galleryImg;
+        document.getElementById('gallery-dialog-title').textContent = btn.dataset.galleryTitle;
+        galleryDialog.showModal();
+      });
+    });
+    document.getElementById('gallery-dialog-close').addEventListener('click', () => galleryDialog.close());
+
+    // Testimonials Carousel
+    const reviews = [
+      {
+        quote: '"The Butter Chicken Royale and Truffle Mushroom Pasta at the same table felt effortless and extraordinary. Easily our favourite anniversary evening in the city."',
+        name: 'Meera Kapoor',
+        date: 'December 18, 2026',
+        avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrAH8DgRlC0j2g1ZZhNRP4Q8oYbWWIo7XG3QjIAQqUDk1N5z1CrbVi-NxR_jfHfHrVi27pdruEhnprx7kd_IqQ85AAd3pLceeLgjkkb4n7F0iy7BJtzAQEN8PRIzDYQ32XKiyIJZWKzktdthDJh6DMotpXfVsRw8YvVkMmoYucEf8uRh_1Z-__DCsesg-xRFX6SRINdwVfor_wXYBHVDJyqr1QEtePXbOqjRNFSH1rYIJyXktPEYMZvV'
+      },
+      {
+        quote: '"Impeccable service, warm candlelit acoustics, and the Smoked Saffron Lamb was unforgettable. Every detail feels curated."',
+        name: 'Rohan Deshmukh',
+        date: 'December 11, 2026',
+        avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrCrr2hidwnGFIdYhIWa4jUm55rXetFJI7gBsPE81jLELOou4Y1Aiz-Us5CGjWWIx09AnppPfecI_jU5UapdDuX5rI7fcXuR8Rxp7dUbBrTgZe0-x3KMpGws_qsi5Blp6CYgbvK1ye5zUHQayntelktzY62ViJLrMjuuId1W0ETRBarmcGTLOOaVbzc8ptzo5hBzxH12Xcz5AQ5M425x0PpSpcoShNDGf0Nm96BHt0Hx5Y7IHWrYVBYS'
+      },
+      {
+        quote: '"We celebrated our engagement dinner on the olive courtyard terrace. From the welcome mocktails to the lava cake, everything was sublime."',
+        name: 'Kabir & Tara Nair',
+        date: 'November 29, 2026',
+        avatar: 'https://lh3.googleusercontent.com/aida/ALJJyrD0NovdnK8Yf2mKxktG-clQdGwY6hMKEg9aDVh37t1M4SMH6RPTOvWdAkjwphOmuldKc2uy_fnriYZnMT_nXqfa8xKQ5xjcuZl0JJ1oQGauYzefoJcilJuUubn4P4RfN84sXLy3K_fh8u5QOklvv_8dwACy4Fa40f9r5bf51kMzoJ0EZfHbPbTg6R2swh5ZqZPmmDjUt7s11xy-XICYhqrpxBYyEWkO3NB2-HRqlBLQLwW0x3QgH4tW'
+      }
+    ];
+    let reviewIdx = 0;
+    function updateReview() {
+      const r = reviews[reviewIdx];
+      document.getElementById('review-quote').textContent = r.quote;
+      document.getElementById('review-name').textContent = r.name;
+      document.getElementById('review-date').textContent = r.date;
+      document.getElementById('review-avatar').src = r.avatar;
+    }
+    document.getElementById('prev-review-btn').addEventListener('click', () => {
+      reviewIdx = (reviewIdx - 1 + reviews.length) % reviews.length;
+      updateReview();
+    });
+    document.getElementById('next-review-btn').addEventListener('click', () => {
+      reviewIdx = (reviewIdx + 1) % reviews.length;
+      updateReview();
+    });
+  </script>
+
+
+</body></html>

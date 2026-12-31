@@ -1,0 +1,855 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAVORA — Checkout &amp; Live Order Tracking</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'matte-black': '#101010',
+        'charcoal': '#1A1A1A',
+        'champagne-gold': '#C9A86A',
+        'warm-cream': '#F8F4EB',
+        'olive-green': '#344434',
+        'burgundy': '#722F37',
+        'primary': '#C9A86A',
+        'on-primary': '#101010',
+        'primary-hover': '#E5C281',
+        'secondary': '#722F37',
+        'on-secondary': '#F8F4EB',
+        'tertiary': '#344434',
+        'on-tertiary': '#F8F4EB',
+        'surface': '#101010',
+        'on-surface': '#F8F4EB',
+        'surface-container-low': '#1A1A1A',
+        'surface-container': '#22201E',
+        'surface-container-high': '#2C2926',
+        'on-surface-variant': '#D0C5B5',
+        'cream-surface': '#F8F4EB',
+        'on-cream-surface': '#101010',
+        'cream-muted': '#4D463A',
+        'outline': '#998F81',
+        'outline-variant': '#362F24',
+        'success': '#3B4B3A',
+        'on-success': '#F8F4EB',
+        'error': '#DE3730',
+        'on-error': '#070707',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'script': ['"Great Vibes"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '80px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'script-lg': ['40px', { lineHeight: '48px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-hover': '600ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-hover': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .panel-enter {
+      animation: fadeSlideUp 400ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .panel-enter { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col justify-between bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- FOCUSED TASK-FLOW HEADER -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin min-h-20 py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm sm:gap-gutter-md">
+          <a href="../savora-homepage/SavoraHomepage.html" aria-label="Back to Menu" class="inline-flex items-center gap-gutter-xs text-on-surface-variant hover:text-primary transition-colors duration-state-change focus-visible:ring-2 focus-visible:ring-primary focus:outline-none rounded-sm p-1">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase hidden sm:inline">Back to Menu</span>
+          </a>
+
+          <span class="h-6 w-px bg-outline-variant hidden sm:inline-block" aria-hidden="true"></span>
+
+          <a href="../savora-homepage/SavoraHomepage.html" class="flex items-center gap-gutter-xs sm:gap-gutter-sm focus-visible:ring-2 focus-visible:ring-primary focus:outline-none rounded-sm">
+            <svg width="26" height="26" viewBox="0 0 36 36" fill="none" aria-hidden="true" class="text-primary shrink-0">
+              <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1"></circle>
+              <path d="M12 22C12 18.5 15 17 18 17C21 17 24 15.5 24 12C24 9.5 21.5 8 18 8C14.5 8 12.5 9.8 12.5 12" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path>
+              <path d="M12 24C12.5 26.2 14.8 28 18 28C21.5 28 24 26.2 24 23.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path>
+              <circle cx="18" cy="17.5" r="1.5" fill="currentColor"></circle>
+            </svg>
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm tracking-widest text-on-surface leading-none">SAVORA</span>
+          </a>
+        </div>
+
+        <!-- Step / Mode Switcher -->
+        <nav aria-label="Order progress" class="flex items-center gap-1 bg-surface-container-low border border-outline-variant p-1 rounded-sm">
+          <button type="button" id="tab-checkout" class="px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-sm bg-primary text-on-primary font-label text-label-sm uppercase transition-colors duration-state-change focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+            <span data-design-text-token="label-sm">1. Checkout</span>
+          </button>
+          <button type="button" id="tab-tracking" class="px-gutter-sm sm:px-gutter-md py-gutter-xs rounded-sm text-on-surface-variant hover:text-on-surface font-label text-label-sm uppercase transition-colors duration-state-change focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+            <span data-design-text-token="label-sm">2. Tracking</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="flex-1 py-section-sm lg:py-section">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin">
+
+        <!-- ========================================================= -->
+        <!-- VIEW 1: CHECKOUT                                          -->
+        <!-- ========================================================= -->
+        <section id="checkout-view" class="panel-enter">
+          <div class="mb-gutter-xl flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-8 h-px bg-primary"></span>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary">ONLINE ORDERING</p>
+            </div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance">
+              Complete Your Order
+            </h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose">
+              Handcrafted in our Jubilee Hills kitchen and delivered in temperature-sealed copper-lined boxes.
+            </p>
+          </div>
+
+          <form id="checkout-form" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <!-- LEFT COLUMN: DELIVERY, ADDRESS & PAYMENT -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-xl">
+
+              <!-- 1. Fulfillment Mode: Delivery or Takeaway -->
+              <div class="bg-surface-container-low border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Fulfillment Method</h2>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Est. 35–45 mins</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md" role="group" aria-label="Delivery or Takeaway">
+                  <button type="button" data-fulfillment="delivery" class="fulfillment-btn flex items-center justify-between gap-gutter-sm p-gutter-md rounded-sm border border-primary bg-surface-container text-on-surface text-left transition-colors duration-state-change focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">delivery_dining</span>
+                      <div>
+                        <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Doorstep Delivery</p>
+                        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">35–45 mins · Free over ₹999</p>
+                      </div>
+                    </div>
+                    <span class="material-symbols-outlined text-primary text-title-md fulfillment-check" aria-hidden="true">check_circle</span>
+                  </button>
+
+                  <button type="button" data-fulfillment="takeaway" class="fulfillment-btn flex items-center justify-between gap-gutter-sm p-gutter-md rounded-sm border border-outline-variant bg-surface-container-low text-on-surface-variant hover:border-primary text-left transition-colors duration-state-change focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                    <div class="flex items-center gap-gutter-sm">
+                      <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">storefront</span>
+                      <div>
+                        <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Self-Pickup</p>
+                        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Ready in 20 mins · No fee</p>
+                      </div>
+                    </div>
+                    <span class="material-symbols-outlined text-outline text-title-md fulfillment-check" aria-hidden="true">radio_button_unchecked</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 2. Saved Addresses & Customer Details -->
+              <div id="delivery-address-section" class="bg-surface-container-low border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Delivery Address</h2>
+                  <button type="button" id="toggle-new-address-btn" class="inline-flex items-center gap-1 text-primary hover:text-primary-hover font-label text-label-sm uppercase focus-visible:ring-2 focus-visible:ring-primary focus:outline-none rounded-sm">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+                    <span data-design-text-token="label-sm">Add New Address</span>
+                  </button>
+                </div>
+
+                <!-- Saved Addresses -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md" role="group" aria-label="Saved addresses">
+                  <button type="button" data-address="Home — Plot 18, Road No. 36, Jubilee Hills, Hyderabad" class="saved-address-btn flex flex-col gap-gutter-xs p-gutter-md rounded-sm border border-primary bg-surface-container text-left transition-colors duration-state-change focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                    <div class="flex items-center justify-between w-full">
+                      <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Home</span>
+                      <span class="material-symbols-outlined text-primary text-title-md addr-check" aria-hidden="true">check_circle</span>
+                    </div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Plot 18, Road No. 36, Jubilee Hills</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Hyderabad, Telangana 500033</p>
+                  </button>
+
+                  <button type="button" data-address="Studio — Level 4, Banjara Hills Road No. 12, Hyderabad" class="saved-address-btn flex flex-col gap-gutter-xs p-gutter-md rounded-sm border border-outline-variant bg-surface-container-low text-left hover:border-primary transition-colors duration-state-change focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                    <div class="flex items-center justify-between w-full">
+                      <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface">Studio</span>
+                      <span class="material-symbols-outlined text-outline text-title-md addr-check" aria-hidden="true">radio_button_unchecked</span>
+                    </div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Level 4, Banjara Hills Rd No. 12</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Hyderabad, Telangana 500034</p>
+                  </button>
+                </div>
+
+                <!-- New Address Fields (Expandable) -->
+                <div id="new-address-fields" hidden class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="addr-line" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Street &amp; Apartment</label>
+                    <input id="addr-line" type="text" placeholder="House / Flat No., Building Name" class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="addr-landmark" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Landmark &amp; Area</label>
+                    <input id="addr-landmark" type="text" placeholder="Near Jubilee Hills Checkpost" class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                  </div>
+                </div>
+
+                <!-- Customer Contact & Delivery Instructions -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="cust-name" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Full Name</label>
+                    <input id="cust-name" type="text" value="Aarav Mehta" required class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="cust-phone" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Mobile Number</label>
+                    <input id="cust-phone" type="tel" value="+91 98765 43210" required class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm tabular-nums focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="delivery-notes" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Delivery Instructions (Optional)</label>
+                  <input id="delivery-notes" type="text" placeholder="e.g., Leave at security desk, no cutlery needed" class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                </div>
+              </div>
+
+              <!-- Takeaway Pickup Card (Shown when Self-Pickup is selected) -->
+              <div id="takeaway-info-section" hidden class="bg-surface-container-low border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Pickup Counter Details</h2>
+                <div class="flex items-start gap-gutter-sm p-gutter-md bg-surface-container border border-outline-variant rounded-sm">
+                  <span class="material-symbols-outlined text-primary text-title-lg shrink-0" aria-hidden="true">location_on</span>
+                  <div class="flex flex-col gap-1">
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">SAVORA Flagship — Concierge Desk</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Plot 42, Road No. 36, Jubilee Hills, Hyderabad · Valet bay available for 10-min pickup.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. Payment Method -->
+              <div class="bg-surface-container-low border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Payment Method</h2>
+                  <div class="flex items-center gap-1 text-primary">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">256-Bit Encrypted</span>
+                  </div>
+                </div>
+
+                <!-- Payment Tabs -->
+                <div class="grid grid-cols-3 gap-gutter-xs" role="group" aria-label="Select payment method">
+                  <button type="button" data-pay="upi" class="pay-tab-btn py-gutter-sm px-gutter-sm rounded-sm border border-primary bg-primary text-on-primary font-label text-label-sm uppercase transition-colors duration-state-change focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                    <span data-design-text-token="label-sm">UPI</span>
+                  </button>
+                  <button type="button" data-pay="card" class="pay-tab-btn py-gutter-sm px-gutter-sm rounded-sm border border-outline-variant bg-surface-container text-on-surface-variant hover:border-primary font-label text-label-sm uppercase transition-colors duration-state-change focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                    <span data-design-text-token="label-sm">Card</span>
+                  </button>
+                  <button type="button" data-pay="cod" class="pay-tab-btn py-gutter-sm px-gutter-sm rounded-sm border border-outline-variant bg-surface-container text-on-surface-variant hover:border-primary font-label text-label-sm uppercase transition-colors duration-state-change focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                    <span data-design-text-token="label-sm">Cash on Delivery</span>
+                  </button>
+                </div>
+
+                <!-- UPI Panel -->
+                <div id="pay-panel-upi" class="flex flex-col gap-gutter-md pt-gutter-sm">
+                  <div class="flex flex-wrap gap-gutter-xs">
+                    <button type="button" data-upi="aarav@okicici" class="upi-chip px-gutter-md py-gutter-xs rounded-sm border border-outline-variant bg-surface-container text-on-surface hover:border-primary font-label text-label-sm uppercase">Google Pay</button>
+                    <button type="button" data-upi="9876543210@ybl" class="upi-chip px-gutter-md py-gutter-xs rounded-sm border border-outline-variant bg-surface-container text-on-surface hover:border-primary font-label text-label-sm uppercase">PhonePe</button>
+                    <button type="button" data-upi="aarav.mehta@paytm" class="upi-chip px-gutter-md py-gutter-xs rounded-sm border border-outline-variant bg-surface-container text-on-surface hover:border-primary font-label text-label-sm uppercase">Paytm</button>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="upi-id" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">UPI ID / VPA</label>
+                    <input id="upi-id" type="text" value="aarav@okicici" placeholder="username@bank" class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                  </div>
+                </div>
+
+                <!-- Card Panel -->
+                <div id="pay-panel-card" hidden class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm">
+                  <div class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                    <label for="card-num" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Card Number</label>
+                    <input id="card-num" type="text" placeholder="4532 •••• •••• 8821" class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm tabular-nums focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="card-exp" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Expiry (MM/YY)</label>
+                    <input id="card-exp" type="text" placeholder="09/28" class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm tabular-nums focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="card-cvv" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">CVV</label>
+                    <input id="card-cvv" type="password" maxlength="4" placeholder="•••" class="w-full bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-md py-gutter-sm text-body-sm tabular-nums focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                  </div>
+                </div>
+
+                <!-- COD Panel -->
+                <div id="pay-panel-cod" hidden class="p-gutter-md bg-surface-container border border-outline-variant rounded-sm">
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                    Pay via cash or QR scan at your doorstep upon delivery. Available for orders up to ₹5,000.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN: ORDER SUMMARY -->
+            <aside class="lg:col-span-5 bg-surface-container-low border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md lg:sticky lg:top-28">
+              <div class="flex items-center justify-between pb-gutter-sm border-b border-outline-variant">
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Order Summary</h2>
+                <span id="summary-item-count" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary tabular-nums">3 Items</span>
+              </div>
+
+              <!-- Cart Line Items -->
+              <div id="checkout-items" class="flex flex-col gap-gutter-md"></div>
+
+              <!-- Coupon Input -->
+              <div class="pt-gutter-sm border-t border-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex gap-gutter-xs">
+                  <input id="coupon-input" type="text" placeholder="Promo code (try SAVORA10)" class="flex-1 bg-surface-container text-on-surface placeholder-outline border border-outline-variant rounded-sm px-gutter-sm py-gutter-xs text-body-sm focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                  <button type="button" id="apply-coupon-btn" class="px-gutter-md py-gutter-xs border border-primary text-primary rounded-sm font-label text-label-sm uppercase hover:bg-primary hover:text-on-primary transition-colors duration-state-change">Apply</button>
+                </div>
+                <p id="coupon-feedback" hidden data-design-text-token="label-sm" class="font-label text-label-sm text-primary"></p>
+              </div>
+
+              <!-- Price Breakdown -->
+              <div class="pt-gutter-sm border-t border-outline-variant flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between text-on-surface-variant">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Item Subtotal</span>
+                  <span id="summary-subtotal" data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">₹1,347</span>
+                </div>
+                <div id="summary-discount-row" hidden class="flex items-center justify-between text-primary">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">SAVORA10 Discount (10%)</span>
+                  <span id="summary-discount" data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">−₹135</span>
+                </div>
+                <div class="flex items-center justify-between text-on-surface-variant">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Delivery &amp; Packaging</span>
+                  <span id="summary-delivery" data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">Free</span>
+                </div>
+                <div class="flex items-center justify-between text-on-surface-variant">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">GST (5%)</span>
+                  <span id="summary-gst" data-design-text-token="body-sm" class="font-body text-body-sm tabular-nums">₹67</span>
+                </div>
+                <div class="flex items-center justify-between pt-gutter-sm mt-1 border-t border-outline-variant">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Grand Total</span>
+                  <span id="summary-total" data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums">₹1,414</span>
+                </div>
+              </div>
+
+              <button type="submit" id="place-order-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full bg-primary text-on-primary py-gutter-md px-gutter-lg rounded-sm font-label text-label-md uppercase hover:bg-primary-hover transition-colors duration-state-change focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                <span id="place-order-label" data-design-text-token="label-md">Place Order &amp; Pay ₹1,414</span>
+              </button>
+            </aside>
+          </form>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- VIEW 2: ORDER CONFIRMATION & LIVE TRACKING                -->
+        <!-- ========================================================= -->
+        <section id="tracking-view" hidden class="panel-enter">
+          <!-- Top Confirmation Banner -->
+          <div class="bg-surface-container-low border border-primary/50 rounded-sm p-gutter-lg lg:p-gutter-xl mb-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-flex items-center gap-1 px-gutter-sm py-1 rounded-sm bg-tertiary text-on-tertiary font-label text-label-sm uppercase">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                  <span id="tracking-badge-text" data-design-text-token="label-sm">Live Order Active</span>
+                </span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary tabular-nums">Order #SAV-ORD-9482</span>
+              </div>
+              <h1 id="tracking-headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface">
+                Preparing Your Dishes
+              </h1>
+              <p id="tracking-subtext" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Chef Vikramaditya&#39;s brigade is finishing your order. Delivering to <span id="tracking-dest" class="text-on-surface">Plot 18, Road No. 36, Jubilee Hills</span>.
+              </p>
+            </div>
+
+            <div class="flex flex-col items-start md:items-end gap-gutter-xs shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Estimated Arrival</span>
+              <span id="tracking-eta" data-design-text-token="display-md" class="font-headline text-headline-lg text-primary tabular-nums">28 mins</span>
+              <button type="button" id="advance-stage-btn" class="mt-1 inline-flex items-center gap-gutter-xs border border-primary text-primary px-gutter-md py-gutter-xs rounded-sm font-label text-label-sm uppercase hover:bg-primary hover:text-on-primary transition-colors duration-state-change focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">fast_forward</span>
+                <span data-design-text-token="label-sm">Simulate Next Stage</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <!-- LEFT: 5-STAGE LIVE PROGRESS TIMELINE -->
+            <div class="lg:col-span-7 bg-surface-container-low border border-outline-variant rounded-sm p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+              <div class="flex items-center justify-between border-b border-outline-variant pb-gutter-md">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Live Kitchen &amp; Delivery Timeline</h2>
+                <span id="tracking-step-counter" data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary tabular-nums">Stage 2 of 5</span>
+              </div>
+
+              <ol id="timeline-list" class="flex flex-col gap-gutter-lg">
+                <!-- Stages rendered/updated cleanly -->
+                <li class="timeline-stage flex items-start gap-gutter-md" data-stage="0">
+                  <span class="stage-icon w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md">receipt_long</span>
+                  </span>
+                  <div class="flex-1 pt-1">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Order Confirmed</h3>
+                      <span class="stage-time font-label text-label-sm text-primary tabular-nums">8:10 PM</span>
+                    </div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Your payment was verified and the kitchen ticket is active.</p>
+                  </div>
+                </li>
+
+                <li class="timeline-stage flex items-start gap-gutter-md" data-stage="1">
+                  <span class="stage-icon w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md">skillet</span>
+                  </span>
+                  <div class="flex-1 pt-1">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Preparing Your Dishes</h3>
+                      <span class="stage-time font-label text-label-sm text-primary tabular-nums">In Progress</span>
+                    </div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Char-grilling tandoori cuts and emulsifying fresh truffle pasta to order.</p>
+                  </div>
+                </li>
+
+                <li class="timeline-stage flex items-start gap-gutter-md" data-stage="2">
+                  <span class="stage-icon w-10 h-10 rounded-full border border-outline-variant bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md">inventory_2</span>
+                  </span>
+                  <div class="flex-1 pt-1">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-variant">Quality &amp; Copper-Seal Packaging</h3>
+                      <span class="stage-time font-label text-label-sm text-outline tabular-nums">Pending</span>
+                    </div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-outline">Chef inspection and thermal-insulated tamper-evident sealing.</p>
+                  </div>
+                </li>
+
+                <li class="timeline-stage flex items-start gap-gutter-md" data-stage="3">
+                  <span class="stage-icon w-10 h-10 rounded-full border border-outline-variant bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md">two_wheeler</span>
+                  </span>
+                  <div class="flex-1 pt-1">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-variant">Out for Delivery</h3>
+                      <span class="stage-time font-label text-label-sm text-outline tabular-nums">Pending</span>
+                    </div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-outline">SAVORA white-glove courier en route via Road No. 36.</p>
+                  </div>
+                </li>
+
+                <li class="timeline-stage flex items-start gap-gutter-md" data-stage="4">
+                  <span class="stage-icon w-10 h-10 rounded-full border border-outline-variant bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md">celebration</span>
+                  </span>
+                  <div class="flex-1 pt-1">
+                    <div class="flex items-center justify-between gap-gutter-sm">
+                      <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-variant">Delivered</h3>
+                      <span class="stage-time font-label text-label-sm text-outline tabular-nums">Pending</span>
+                    </div>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-outline">Bon appétit! Enjoy your SAVORA dining experience at home.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <!-- RIGHT: COURIER / ROUTE CARD & RECEIPT -->
+            <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+              <!-- Courier & Route Card -->
+              <div class="bg-surface-container-low border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Dispatch &amp; Courier</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant tabular-nums">2.4 km away</span>
+                </div>
+
+                <div class="p-gutter-md bg-surface-container border border-outline-variant rounded-sm flex items-center justify-between gap-gutter-md">
+                  <div class="flex items-center gap-gutter-sm">
+                    <img src="images/image_1.png" alt="Courier Raghavendra K." class="w-12 h-12 rounded-full object-cover border border-primary/50 shrink-0">
+                    <div>
+                      <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Raghavendra K.</p>
+                      <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">SAVORA Fleet · 4.9 ★</p>
+                    </div>
+                  </div>
+                  <a href="tel:+919876543210" aria-label="Call courier" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-primary text-primary hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md">call</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Receipt Summary -->
+              <div class="bg-surface-container-low border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between pb-gutter-sm border-b border-outline-variant">
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Order Receipt</h2>
+                  <span id="tracking-paid-badge" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary">Paid via UPI</span>
+                </div>
+                <div id="tracking-items-summary" class="flex flex-col gap-gutter-xs"></div>
+                <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Total Paid</span>
+                  <span id="tracking-total-paid" data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums">₹1,414</span>
+                </div>
+                <div class="pt-gutter-sm flex flex-col sm:flex-row gap-gutter-sm">
+                  <a href="../savora-homepage/SavoraHomepage.html" class="flex-1 text-center border border-primary text-on-surface py-gutter-sm px-gutter-md rounded-sm font-label text-label-sm uppercase hover:bg-primary hover:text-on-primary transition-colors duration-state-change">Order More Dishes</a>
+                  <button type="button" id="back-to-checkout-btn" class="flex-1 text-center bg-surface-container text-on-surface-variant border border-outline-variant py-gutter-sm px-gutter-md rounded-sm font-label text-label-sm uppercase hover:border-primary hover:text-on-surface transition-colors duration-state-change">Edit / New Order</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- COMPACT FOOTER -->
+    <footer class="bg-matte-black text-on-surface border-t border-outline-variant py-gutter-lg">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-outline">© 2026 SAVORA Fine Dining · Jubilee Hills, Hyderabad</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Kitchen Concierge: <span class="text-primary tabular-nums">+91 40 2355 8899</span></p>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="8c1adb852503790b===../../images/dish_butter_chicken.jpg|||7773091f300ef477===../../images/dish_truffle_pasta.jpg|||271e55396c843478===../../images/dish_chocolate_lava.jpg">
+    // Initial Cart Items
+    const orderItems = [
+      { name: 'Butter Chicken Royale', price: 549, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDnYsuJiSqr6tpi4cOPdkmWVitNICoRR9EPOwy0ICYCpbGWpW0JsLv-EwOz42dZ3mfeyCqt2PD-uGJqMO_UQxVQGf4qbZbvapoLwXD5UkakaK7J3-qBLlmCmYlpIU19gLOOFwZuw-_Bee414jBlIB2O6ZTrjybD0gUXNhgnGrS6rPyTkbQQZ_Asbg-vftYpDEJXZYmXb2wfd4ZYunGEQz-nxOgUroHtBvzBxwRxFeiBnvoKwgZfsTAwsPn1B_U' },
+      { name: 'Truffle Mushroom Pasta', price: 499, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrC7zIOZB4pQemQ5w95A25cb8-n9bmAFu5mqRQ68qIuU8gVLNWOP46DQJgre_Yk5hECf9ppgDy-bB7eYXVc4N_ilGYAOBzMEHiXPMIrynjEa4lU7uVcxoTuYMFu1XkwlBtHKrSPry7Kh8FnOMdB2oKNs2ls_UtKopV-EgyDJjmi15sFJuZIr7PQ324LnDgcnrUgo9PSw5jPlpxmCt8AAmB0WYVSTwJ_Gcvzse5cQUkVhheMDs3eJ_weY0v0Qaw' },
+      { name: 'Chocolate Lava Cake', price: 299, qty: 1, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDMUB3VON-F3CILOYEXmtFJZVgwmMnO_KnngfBjBbyGPHGal7euyORBlxf03G2xYBvT3y2XoOdA-z9exBNdHlMyinGIeyPTFj0fuBmsPoDDqy-qR31ZKBokZ89rJitUy4yB5Pm8o25o1o-eXnWeT9jdc_43j3Df-3LZ4aXzMxCFcezFarH6L_-NGGIiEp7vQ1jintkG7_oteSjhcPj8TBPsAO5csYj9vSpm7lSrmxt-edmMNhb-Y1a13dgt9io' }
+    ];
+    let fulfillment = 'delivery';
+    let paymentMethod = 'UPI';
+    let discountRate = 0;
+    let selectedAddress = 'Plot 18, Road No. 36, Jubilee Hills, Hyderabad';
+
+    // Tab Switching
+    const checkoutView = document.getElementById('checkout-view');
+    const trackingView = document.getElementById('tracking-view');
+    const tabCheckout = document.getElementById('tab-checkout');
+    const tabTracking = document.getElementById('tab-tracking');
+
+    function showView(view) {
+      const isCheckout = view === 'checkout';
+      checkoutView.hidden = !isCheckout;
+      trackingView.hidden = isCheckout;
+
+      tabCheckout.classList.toggle('bg-primary', isCheckout);
+      tabCheckout.classList.toggle('text-on-primary', isCheckout);
+      tabCheckout.classList.toggle('text-on-surface-variant', !isCheckout);
+
+      tabTracking.classList.toggle('bg-primary', !isCheckout);
+      tabTracking.classList.toggle('text-on-primary', !isCheckout);
+      tabTracking.classList.toggle('text-on-surface-variant', isCheckout);
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    tabCheckout.addEventListener('click', () => showView('checkout'));
+    tabTracking.addEventListener('click', () => showView('tracking'));
+    document.getElementById('back-to-checkout-btn').addEventListener('click', () => showView('checkout'));
+
+    // Fulfillment Toggle
+    const deliveryAddrSection = document.getElementById('delivery-address-section');
+    const takeawaySection = document.getElementById('takeaway-info-section');
+    document.querySelectorAll('.fulfillment-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        fulfillment = btn.dataset.fulfillment;
+        document.querySelectorAll('.fulfillment-btn').forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('border-primary', active);
+          b.classList.toggle('bg-surface-container', active);
+          b.classList.toggle('text-on-surface', active);
+          b.classList.toggle('border-outline-variant', !active);
+          b.classList.toggle('bg-surface-container-low', !active);
+          b.classList.toggle('text-on-surface-variant', !active);
+          const icon = b.querySelector('.fulfillment-check');
+          icon.textContent = active ? 'check_circle' : 'radio_button_unchecked';
+          icon.classList.toggle('text-primary', active);
+          icon.classList.toggle('text-outline', !active);
+        });
+        deliveryAddrSection.hidden = fulfillment !== 'delivery';
+        takeawaySection.hidden = fulfillment !== 'takeaway';
+        renderSummary();
+      });
+    });
+
+    // Saved Address Selection
+    document.querySelectorAll('.saved-address-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        selectedAddress = btn.dataset.address;
+        document.querySelectorAll('.saved-address-btn').forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('border-primary', active);
+          b.classList.toggle('bg-surface-container', active);
+          b.classList.toggle('border-outline-variant', !active);
+          b.classList.toggle('bg-surface-container-low', !active);
+          const icon = b.querySelector('.addr-check');
+          icon.textContent = active ? 'check_circle' : 'radio_button_unchecked';
+          icon.classList.toggle('text-primary', active);
+          icon.classList.toggle('text-outline', !active);
+        });
+      });
+    });
+
+    document.getElementById('toggle-new-address-btn').addEventListener('click', () => {
+      const box = document.getElementById('new-address-fields');
+      box.hidden = !box.hidden;
+    });
+
+    // Payment Tabs
+    const payPanels = {
+      upi: document.getElementById('pay-panel-upi'),
+      card: document.getElementById('pay-panel-card'),
+      cod: document.getElementById('pay-panel-cod')
+    };
+    document.querySelectorAll('.pay-tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.pay;
+        paymentMethod = key === 'upi' ? 'UPI' : key === 'card' ? 'Card' : 'Cash on Delivery';
+        document.querySelectorAll('.pay-tab-btn').forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('bg-primary', active);
+          b.classList.toggle('text-on-primary', active);
+          b.classList.toggle('border-primary', active);
+          b.classList.toggle('bg-surface-container', !active);
+          b.classList.toggle('text-on-surface-variant', !active);
+          b.classList.toggle('border-outline-variant', !active);
+        });
+        Object.keys(payPanels).forEach((k) => {
+          payPanels[k].hidden = k !== key;
+        });
+      });
+    });
+
+    document.querySelectorAll('.upi-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        document.getElementById('upi-id').value = chip.dataset.upi;
+      });
+    });
+
+    // Order Summary Renderer
+    const itemsEl = document.getElementById('checkout-items');
+    const trackingItemsEl = document.getElementById('tracking-items-summary');
+
+    function renderSummary() {
+      const totalCount = orderItems.reduce((s, i) => s + i.qty, 0);
+      const subtotal = orderItems.reduce((s, i) => s + i.price * i.qty, 0);
+      const discount = Math.round(subtotal * discountRate);
+      const afterDiscount = subtotal - discount;
+      const deliveryFee = fulfillment === 'takeaway' || afterDiscount >= 999 || subtotal === 0 ? 0 : 49;
+      const gst = Math.round(afterDiscount * 0.05);
+      const grandTotal = afterDiscount + deliveryFee + gst;
+
+      document.getElementById('summary-item-count').textContent = `${totalCount} ${totalCount === 1 ? 'Item' : 'Items'}`;
+      document.getElementById('summary-subtotal').textContent = '₹' + subtotal.toLocaleString('en-IN');
+      document.getElementById('summary-discount-row').hidden = discount === 0;
+      document.getElementById('summary-discount').textContent = '−₹' + discount.toLocaleString('en-IN');
+      document.getElementById('summary-delivery').textContent = deliveryFee === 0 ? 'Free' : '₹' + deliveryFee;
+      document.getElementById('summary-gst').textContent = '₹' + gst.toLocaleString('en-IN');
+      document.getElementById('summary-total').textContent = '₹' + grandTotal.toLocaleString('en-IN');
+      document.getElementById('place-order-label').textContent = `Place Order & Pay ₹${grandTotal.toLocaleString('en-IN')}`;
+      document.getElementById('tracking-total-paid').textContent = '₹' + grandTotal.toLocaleString('en-IN');
+
+      itemsEl.innerHTML = orderItems.map((item, idx) => `
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <img src="${item.img}" alt="${item.name}" class="w-12 h-12 rounded-sm object-cover shrink-0">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-on-surface truncate">${item.name}</p>
+              <p class="font-body text-body-sm text-on-surface-variant tabular-nums">₹${item.price} each</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <button type="button" data-idx="${idx}" aria-label="Decrease ${item.name}" class="qty-dec w-7 h-7 rounded-sm border border-outline-variant text-on-surface hover:border-primary hover:text-primary flex items-center justify-center">−</button>
+            <span class="font-title text-title-md text-on-surface tabular-nums w-5 text-center">${item.qty}</span>
+            <button type="button" data-idx="${idx}" aria-label="Increase ${item.name}" class="qty-inc w-7 h-7 rounded-sm border border-outline-variant text-on-surface hover:border-primary hover:text-primary flex items-center justify-center">+</button>
+          </div>
+        </div>
+      `).join('');
+
+      trackingItemsEl.innerHTML = orderItems.map((item) => `
+        <div class="flex items-center justify-between text-on-surface-variant">
+          <span class="font-body text-body-sm">${item.qty} × ${item.name}</span>
+          <span class="font-body text-body-sm tabular-nums text-on-surface">₹${(item.price * item.qty).toLocaleString('en-IN')}</span>
+        </div>
+      `).join('');
+
+      itemsEl.querySelectorAll('.qty-inc').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          orderItems[Number(btn.dataset.idx)].qty += 1;
+          renderSummary();
+        });
+      });
+      itemsEl.querySelectorAll('.qty-dec').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const i = Number(btn.dataset.idx);
+          if (orderItems[i].qty > 1) orderItems[i].qty -= 1;
+          renderSummary();
+        });
+      });
+    }
+    renderSummary();
+
+    // Coupon Apply
+    document.getElementById('apply-coupon-btn').addEventListener('click', () => {
+      const code = document.getElementById('coupon-input').value.trim().toUpperCase();
+      const fb = document.getElementById('coupon-feedback');
+      fb.hidden = false;
+      if (code === 'SAVORA10') {
+        discountRate = 0.1;
+        fb.textContent = '10% SAVORA Privé discount applied.';
+      } else {
+        discountRate = 0;
+        fb.textContent = 'Try promo code SAVORA10 for 10% off.';
+      }
+      renderSummary();
+    });
+
+    // Place Order -> Live Tracking
+    document.getElementById('checkout-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const customLine = document.getElementById('addr-line').value.trim();
+      const customLandmark = document.getElementById('addr-landmark').value.trim();
+      const destText = fulfillment === 'takeaway'
+        ? 'SAVORA Flagship Pickup Counter, Jubilee Hills'
+        : (customLine ? `${customLine}${customLandmark ? ', ' + customLandmark : ''}` : selectedAddress);
+      document.getElementById('tracking-dest').textContent = destText;
+      document.getElementById('tracking-paid-badge').textContent = paymentMethod === 'Cash on Delivery' ? 'Pay on Delivery' : `Paid via ${paymentMethod}`;
+      showView('tracking');
+    });
+
+    // Live Tracking Stage Simulator
+    const stageMeta = [
+      { title: 'Order Confirmed', eta: '35 mins' },
+      { title: 'Preparing Your Dishes', eta: '28 mins' },
+      { title: 'Quality & Copper-Seal Packaging', eta: '18 mins' },
+      { title: 'Out for Delivery', eta: '9 mins' },
+      { title: 'Delivered', eta: 'Arrived' }
+    ];
+    let currentStage = 1;
+
+    function updateTimelineUI() {
+      const meta = stageMeta[currentStage];
+      document.getElementById('tracking-headline').textContent = meta.title;
+      document.getElementById('tracking-eta').textContent = meta.eta;
+      document.getElementById('tracking-step-counter').textContent = `Stage ${currentStage + 1} of 5`;
+
+      document.querySelectorAll('.timeline-stage').forEach((li, idx) => {
+        const iconWrap = li.querySelector('.stage-icon');
+        const heading = li.querySelector('h3');
+        const desc = li.querySelector('p');
+        const timeEl = li.querySelector('.stage-time');
+        const doneOrActive = idx <= currentStage;
+
+        iconWrap.classList.toggle('bg-primary', doneOrActive);
+        iconWrap.classList.toggle('text-on-primary', doneOrActive);
+        iconWrap.classList.toggle('border', !doneOrActive);
+        iconWrap.classList.toggle('border-outline-variant', !doneOrActive);
+        iconWrap.classList.toggle('bg-surface-container', !doneOrActive);
+        iconWrap.classList.toggle('text-on-surface-variant', !doneOrActive);
+
+        heading.classList.toggle('text-on-surface', doneOrActive);
+        heading.classList.toggle('text-on-surface-variant', !doneOrActive);
+        desc.classList.toggle('text-on-surface-variant', doneOrActive);
+        desc.classList.toggle('text-outline', !doneOrActive);
+
+        if (idx < currentStage) {
+          timeEl.textContent = 'Completed';
+          timeEl.classList.add('text-primary');
+          timeEl.classList.remove('text-outline');
+        } else if (idx === currentStage) {
+          timeEl.textContent = currentStage === 4 ? 'Delivered' : 'In Progress';
+          timeEl.classList.add('text-primary');
+          timeEl.classList.remove('text-outline');
+        } else {
+          timeEl.textContent = 'Pending';
+          timeEl.classList.remove('text-primary');
+          timeEl.classList.add('text-outline');
+        }
+      });
+    }
+
+    document.getElementById('advance-stage-btn').addEventListener('click', () => {
+      currentStage = (currentStage + 1) % stageMeta.length;
+      updateTimelineUI();
+    });
+  </script>
+
+
+</body></html>
